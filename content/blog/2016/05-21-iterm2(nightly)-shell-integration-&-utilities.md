@@ -19,12 +19,13 @@ Summary: 오랜만에 iTerm2 nightly 버전을 받았다. 새로운 기능을 �
 
 음.! 뭔가 이상하다...
 
-    :::
-    You will also have these commands:
-    imgcat filename
-      Displays the image inline.
-    it2dl filename
-      Downloads the specified file, saving it in your Downloads folder.
+```text
+You will also have these commands:
+imgcat filename
+  Displays the image inline.
+it2dl filename
+  Downloads the specified file, saving it in your Downloads folder.
+```
 
 ????
 

@@ -22,31 +22,31 @@ Summary: PSR-1, 기본 코딩 표준 번역
 
 - [MUST] 파일은 `<?php` 와 `<?=` 태그만 사용해야 합니다.
 
-    > Files MUST use only `<?php` and `<?=` tags.
+  > Files MUST use only `<?php` and `<?=` tags.
 
 - [MUST] 파일은 PHP 코드에 BOM 없이 UTF-8만 사용해야 합니다.
 
-    > Files MUST use only UTF-8 without BOM for PHP code.
+  > Files MUST use only UTF-8 without BOM for PHP code.
 
 - [SHOULD] 파일에는 심벌 (classes, functions, constants, 등)을 선언*하거나* 사이드 이펙트 (예, 출력 생성, .ini 설정 변경, 등)을 발생시키는 작업 중 하나만 하여야 합니다. [SHOULD NOT] 둘이 같이 선언되면 안됩니다.
 
-    > Files SHOULD *either* declare symbols (classes, functions, constants, etc.) *or* cause side-effects (e.g. generate output, change .ini settings, etc.) but SHOULD NOT do both.
+  > Files SHOULD *either* declare symbols (classes, functions, constants, etc.) *or* cause side-effects (e.g. generate output, change .ini settings, etc.) but SHOULD NOT do both.
 
 - [MUST] Namespaces와 classes는 반드시 "autoloading" 해야 합니다. PSR: [[~~PSR-0~~](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md), [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)]
 
-    > Namespaces and classes MUST follow an “autoloading” PSR: [[PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md), [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)].
+  > Namespaces and classes MUST follow an “autoloading” PSR: [[PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md), [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)].
 
 - [MUST] 클레스 이름은 반드시 `StudlyCaps` 로 선언되어야 합니다.
 
-    > Class names MUST be declared in `StudlyCaps`.
+  > Class names MUST be declared in `StudlyCaps`.
 
 - [MUST] 클래스 상수는 모두 대문자로 밑줄 구분 기호로 선언해야 합니다.
 
-    > Class constants MUST be declared in all upper case with underscore separators.
+  > Class constants MUST be declared in all upper case with underscore separators.
 
 - [MUST] 메소드 이름은 `camelCase` 로 선언되어야 합니다.
 
-    > Method names MUST be declared in `camelCase`.
+  > Method names MUST be declared in `camelCase`.
 
 ## 2. 파일
 

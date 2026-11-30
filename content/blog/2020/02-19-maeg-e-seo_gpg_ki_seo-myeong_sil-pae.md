@@ -31,8 +31,8 @@ MacOS의 경우, `pinentry` 가 `pinentry-mac`으로 패키징되어있다. 그�
 ```shell
 brew install pinentry-mac
 
-echo 'pinentry-program ${which pinentry}' >> ~/.gnupg/gpg-agent.conf
-echo 'export GPG_TTY=$(tty) >> ~/.zshrc
+echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
+echo 'export GPG_TTY=$(tty)' >> ~/.zshrc
 ```
 
 작동하는지 테스트

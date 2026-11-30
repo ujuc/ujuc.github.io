@@ -53,7 +53,7 @@ ERROR: failed to calculate checksum
 
 - [actions/checkout][1]
 
-```
+```text
 ## Run actions/checkout@v4
 Temporarily overriding
   HOME='/home/runner/work/_temp/4d270f53-51a0-434e-aa52-9f4e95bf278a'

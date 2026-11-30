@@ -33,7 +33,7 @@ git config --global commit.template ~/.gitmessage
 
 #### version 26-02-18
 
-```
+```text
 # <type>: <subject>
 ##### Subject 50 characters ################# -> |
 
@@ -64,7 +64,7 @@ git config --global commit.template ~/.gitmessage
 
 #### version 19-02-02
 
-```
+```text
 # <type>: <subject>
 ##### Subject 50 characters ################# -> |
 
