@@ -14,7 +14,7 @@ Summary: iTerm를 사용하다보면 커멘드라인 맨앞으로간다거나 �
 2. Profile > Keys
 3. Presets... > Natual Text Editing
 
-<img src="{static}/img/2019/12-25/iterm2.png" width="30%">
+<img src="{static}/img/2019/12-25/iterm2.png" width="30%" alt="iTerm2 Key Mappings의 Presets 메뉴에서 Natural Text Editing 선택">
 
 ---
 

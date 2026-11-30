@@ -11,7 +11,7 @@ JSON API 스팩 문서를 다시 번역하면서 꽤나 긴 markdown 문서를 �
 
 코멘트 남기는 방법은 다음처럼 구성하면 된다.
 
-```
+```markdown
 [comment]: # (This is a comment.)
 [//]: # (This is a comment.)
 ```

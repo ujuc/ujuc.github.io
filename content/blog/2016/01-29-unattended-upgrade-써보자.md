@@ -17,15 +17,17 @@ AWS에서 서비스를 Ubuntu로 하고 있는데, 요즘 보안 이슈들이 �
 
 ### 사용법
 
-    :::shell
-    $ sudo unattended-upgrade
+```console
+$ sudo unattended-upgrade
+```
 
 하게되면 알아서 보안 패치를 업그레이드하고 관련된 내용들을 `/var/log/unattended-upgrades.log`에서 확인할 수 있다. 관련해서 추가적으로 만들어지는 내용들도 있고, 특정된 내용들을 구성할 수도 있다.
 
 만약 설치를 하지 않고, 어떠한 보안업데트가 되는지를 확인하고 싶다면, 아래와 같은 명령어를 사용하여 업그레이드를 하면된다.
 
-    :::shell
-    $ sudo unattended-upgrade --dry-run
+```console
+$ sudo unattended-upgrade --dry-run
+```
 
 왠만해서는 `--dry-run` 옵션을 이용하여, 업그레이드를 할 수 있도록 확인해주면 되는데, 쉽지는 않지...
 

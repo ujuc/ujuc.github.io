@@ -26,53 +26,54 @@ brew 업그레이드하다가 `git-vender`라는 확장 프로그램이 보였�
 
 Readme에 있는 예제를 가져왔다. 만들어보는 것보다 낫다 판단해서. 아직 `git-subtree`를 모르겠는데 뭐...
 
-    :::shell
-    $ # Chekout github.com/brettlangdon/forge@v0.1.6 를 가져온다.
-    $ git vendor add forge https://github.com/brettlangdon/forge v0.1.6
-    + git subtree add --prefix vendor/github.com/brettlangdon/forge --message 'Add "forge" from "https://github.com/brettlangdon/	forge@v0.1.6"
+```console
+$ # Chekout github.com/brettlangdon/forge@v0.1.6 를 가져온다.
+$ git vendor add forge https://github.com/brettlangdon/forge v0.1.6
++ git subtree add --prefix vendor/github.com/brettlangdon/forge --message 'Add "forge" from "https://github.com/brettlangdon/	forge@v0.1.6"
 
-    git-vendor-name: forge
-    git-vendor-dir: vendor/github.com/brettlangdon/forge
-    git-vendor-repository: https://github.com/brettlangdon/forge
-    git-vendor-ref: v0.1.6
-    ' https://github.com/brettlangdon/forge v0.1.6 --squash
-    git fetch https://github.com/brettlangdon/forge v0.1.6
-    warning: no common commits
-    remote: Counting objects: 405, done.
-    remote: Total 405 (delta 0), reused 0 (delta 0), pack-reused 404
-    Receiving objects: 100% (405/405), 68.31 KiB | 0 bytes/s, done.
-    Resolving deltas: 100% (227/227), done.
-    From https://github.com/brettlangdon/forge
-     * tag               v0.1.6     -> FETCH_HEAD
-    Added dir 'vendor/github.com/brettlangdon/forge'
+git-vendor-name: forge
+git-vendor-dir: vendor/github.com/brettlangdon/forge
+git-vendor-repository: https://github.com/brettlangdon/forge
+git-vendor-ref: v0.1.6
+' https://github.com/brettlangdon/forge v0.1.6 --squash
+git fetch https://github.com/brettlangdon/forge v0.1.6
+warning: no common commits
+remote: Counting objects: 405, done.
+remote: Total 405 (delta 0), reused 0 (delta 0), pack-reused 404
+Receiving objects: 100% (405/405), 68.31 KiB | 0 bytes/s, done.
+Resolving deltas: 100% (227/227), done.
+From https://github.com/brettlangdon/forge
+ * tag               v0.1.6     -> FETCH_HEAD
+Added dir 'vendor/github.com/brettlangdon/forge'
 
-    $ # 목록으로보면..
-    $ git vendor list
-    forge@v0.1.6:
-        name:   forge
-        dir:    vendor/github.com/brettlangdon/forge
-        repo:   https://github.com/brettlangdon/forge
-        ref:    v0.1.6
-        commit: 3335840c5f0ad9e821006588f1b16a3385d9c318
+$ # 목록으로보면..
+$ git vendor list
+forge@v0.1.6:
+    name:   forge
+    dir:    vendor/github.com/brettlangdon/forge
+    repo:   https://github.com/brettlangdon/forge
+    ref:    v0.1.6
+    commit: 3335840c5f0ad9e821006588f1b16a3385d9c318
 
-    $ # 업데이트를 하면
-    $ git vendor update forge v0.1.7
-    From https://github.com/brettlangdon/forge
-    	* tag               v0.1.7     -> FETCH_HEAD
-    Merge made by the 'recursive' strategy.
-     vendor/github.com/brettlangdon/forge/forge_test.go | 2 ++
-     vendor/github.com/brettlangdon/forge/scanner.go    | 4 ++++
-     vendor/github.com/brettlangdon/forge/test.cfg      | 1 +
-     3 files changed, 7 insertions(+)
+$ # 업데이트를 하면
+$ git vendor update forge v0.1.7
+From https://github.com/brettlangdon/forge
+	* tag               v0.1.7     -> FETCH_HEAD
+Merge made by the 'recursive' strategy.
+ vendor/github.com/brettlangdon/forge/forge_test.go | 2 ++
+ vendor/github.com/brettlangdon/forge/scanner.go    | 4 ++++
+ vendor/github.com/brettlangdon/forge/test.cfg      | 1 +
+ 3 files changed, 7 insertions(+)
 
-    $ # 확인하면..
-    $ git vendor list
-    forge@v0.1.7:
-        name:   forge
-        dir:    vendor/github.com/brettlangdon/forge
-        repo:   https://github.com/brettlangdon/forge
-        ref:    v0.1.7
-        commit: 071c5f108e0af39bf67a87fc766ea9bfb72b9ee7
+$ # 확인하면..
+$ git vendor list
+forge@v0.1.7:
+    name:   forge
+    dir:    vendor/github.com/brettlangdon/forge
+    repo:   https://github.com/brettlangdon/forge
+    ref:    v0.1.7
+    commit: 071c5f108e0af39bf67a87fc766ea9bfb72b9ee7
+```
 
 
 ## 관련 페이지

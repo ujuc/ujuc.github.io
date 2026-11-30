@@ -11,9 +11,10 @@ Summary: vim에서 코드의 길이를 줄을 그어 쉽게 확인하자.
 그나마 기본적으로 설정해놓은 80줄은 쉽게 찾으나... 커밋 제목인 50자, 커밋 메시지
 제한인 72자를 확인하는게 쉽지가 않아서 줄을 그어놓고 사용하기위해 설정을 한다.
 
-    :::
-    set cc=51,73,81,121
-    highlight ColorColumn ctermbg=17 guibg=navyblue
+```vim
+set cc=51,73,81,121
+highlight ColorColumn ctermbg=17 guibg=navyblue
+```
 
 위와 같이 설정하면 아래와 같이 줄이 그어져있는 모습을 볼 수 있다.
 

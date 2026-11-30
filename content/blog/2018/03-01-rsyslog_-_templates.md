@@ -63,7 +63,7 @@ template(name="FileFormat" type="list") {
 	* 7.4.1 버전이후로 나온 타입이다.
 	* 예제를 보면 더 쉽게 알수 있을 것이다.
 
-```
+```text
 set $!usr!tpl2!msg = $msg;
 set $!usr!tpl2!dataflow = field($msg, 58, 2);
 template(name="tpl2" type="subtree" subtree="$!usr!tpl2")
@@ -101,7 +101,7 @@ template(name="outfmt" type="list" option.jsonf="on") {
 
 이렇게 작성하면,
 
-```
+```json
 {
   "@timestamp": "2018-03-01T01:00:00+00:00",
   "host": "172.20.245.8",

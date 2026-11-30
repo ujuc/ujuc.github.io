@@ -142,7 +142,7 @@ Kube를하면 MSA라고 하는 분들도 계시고, 인프라를 하려면 Kube�
 
 ### 2019년 작성 리스트
 
-<img src="{static}/img/2019/12-28/blog_list.png" width="30%">
+<img src="{static}/img/2019/12-28/blog_list.png" width="30%" alt="2019년에 쓴 블로그 글 목록">
 
 - 블로그 글 12개 썼다!
   - 아직 일자가 남아서 늘수 있다. 그래도 1개정도..?
@@ -150,7 +150,7 @@ Kube를하면 MSA라고 하는 분들도 계시고, 인프라를 하려면 Kube�
 
 ### 정산
 
-<img src="{static}/img/2019/12-28/blog_ga1.png" width="30%">
+<img src="{static}/img/2019/12-28/blog_ga1.png" width="30%" alt="Google Analytics 요일·시간대별 사용자 수 히트맵 (2019년)">
 
 ![2019 blog ga daily]({static}/img/2019/12-28/blog_ga2.png)
 

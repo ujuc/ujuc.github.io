@@ -63,7 +63,7 @@ eval `direnv hook tcsh`
 
 다음으로는 다음과 같이 설정해주면 된다.
 
-```
+```console
 $ cd playground
 $ echo export FOO=foo > .envrc
 direnv: error .envrc is blocked. Run `direnv allow` to approve its content.

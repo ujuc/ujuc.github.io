@@ -5,6 +5,7 @@ from pelicanconf import *
 
 SITEURL = "https://ujuc.github.io"
 RELATIVE_URLS = False
+SEO_ENHANCER_SITEMAP_URL = SITEURL + "/sitemap.xml"
 
 FEED_MAX_ITEMS = 10
 FEED_ALL_RSS = "feeds/rss.xml"
@@ -19,12 +20,9 @@ DELETE_OUTPUT_DIRECTORY = True
 GOOGLE_ANALYTICS = "G-X9EBSXCBTS"
 GOOGLE_ADSENSE = "ca-pub-1014314833699403"
 
-BMC_CODE = "8967ktT"
-
 # Comment Services
-UTTERANCES = True
 GISCUS = True
 REPO_NAME = "ujuc/ujuc.github.io"
 REPO_ID = "MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ=="
-GISUS_CATEGORY = "General"
-GISUS_CATEGORY_ID = "MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy"
+GISCUS_CATEGORY = "General"
+GISCUS_CATEGORY_ID = "MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy"
