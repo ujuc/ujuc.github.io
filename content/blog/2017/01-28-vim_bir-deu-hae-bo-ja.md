@@ -7,7 +7,7 @@ Summary: 이번에 플러그인을 사용하기 위해서 했던 작업들을 �
 
 vim 플러그인중 jedi-vim 을 사용하는데. 설치된 vim 에서 python 플러그가 켜있지 않아 관련되서 플러그인을 사용하지 않는다는 아래와 같은 에러 메시지를 뿜고 있었다.
 
-```
+```text
 Error: jedi-vim failed to initialize Python: jedi#setup_py_version: \
         Vim(py3file):Traceback (most recent call last): \
         (in function jedi#init_python[3]..<SNR>72_init_python[50]..jedi

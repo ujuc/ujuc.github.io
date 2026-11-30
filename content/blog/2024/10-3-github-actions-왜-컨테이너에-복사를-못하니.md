@@ -40,7 +40,7 @@ COPY ./node_modules ./node_modules
 
 # 결과
 
-```
+```text
 ERROR: failed to calculate checksum
   of ref e029::mclu: "/node_modules": not found
 ```

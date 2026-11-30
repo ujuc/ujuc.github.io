@@ -77,7 +77,7 @@ $ brew install mcrypt
 
 * `libz` error
 
-```
+```text
 configure: error: Cannot find libz
 ```
 
