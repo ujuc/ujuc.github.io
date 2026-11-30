@@ -24,6 +24,10 @@ dev = [
   "ty>=0.0.114",
 ]
 
+[tool.uv]
+# pelican 4.12.0 pins pygments<2.20.0; override for GHSA-5239-wwwm-4pmq.
+override-dependencies = ["pygments>=2.21.0"]
+
 [build-system]
 requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
