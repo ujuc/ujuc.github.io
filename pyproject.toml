@@ -3,15 +3,15 @@ name = "ujuc.github.io"
 version = "2.1.0"
 description = "blog"
 readme = "README.md"
-requires-python = ">= 3.13"
+requires-python = ">=3.15"
 authors = [{ name = "sungjin.kang", email = "ujuc@ujuc.me" }]
 dependencies = [
   "cleo>=2.1.0",
   "markdown-mermaidjs>=2.0.0",
-  "markdown>=3.8",
+  "markdown>=3.11.4",
   "pelican-seo>=1.4.0",
-  "pelican>=4.11.0",
-  "pendulum>=3.1.0",
+  "pelican>=4.12.0",
+  "pendulum>=3.3.0",
 ]
 
 [project.scripts]
@@ -19,13 +19,13 @@ cli = "cli.main:run"
 
 [dependency-groups]
 dev = [
-  "pre-commit>=4.2.0",
-  "ruff>=0.16.5",
-  "ty>=0.0.1a16",
+  "pre-commit>=4.7.0",
+  "ruff>=0.17.6",
+  "ty>=0.0.114",
 ]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch.metadata]
