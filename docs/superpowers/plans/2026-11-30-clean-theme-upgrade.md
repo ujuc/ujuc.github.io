@@ -292,7 +292,7 @@ grep -rc 'utteranc' "$W/after"/20*/*/*/*/index.html | grep -v ':0' | wc -l      
   1. 사용자가 #72의 본문과 댓글을 백업하고, 끝났다고 알려 준다.
   2. 사용자의 명시적 승인을 받은 뒤 #72를 삭제한다. 삭제는 되돌릴 수 없다. `gh api graphql -f query='mutation{deleteDiscussion(input:{id:"<#72 node id>"}){discussion{number}}}'`을 쓰거나 GitHub UI에서 직접 지운다.
   3. 그다음 #49를 Step 1과 Step 2의 방식으로 변환하고 이름을 바꾼다. #72를 먼저 지우지 않으면 같은 제목이 두 개가 되어 giscus 매칭이 모호해진다.
-- [ ] **Step 4:** 이미 고아가 된 giscus discussion 두 개를 함께 고친다. 제목의 `...` 때문에 현재 `<title>`과 맞지 않는다. #60(`잘 밤에 쓸데없는 생각하기.../Git flow, GitHub flow, GitLab flow`, 댓글 3개)과 #66(`잘 밤에 쓸데없는 생각하기.../[번역] Tig Manual`, 댓글 1개)의 이름을 현재 `<title>` 문자열로 바꾼다. 현재 Tig 글 제목은 `Tig Manual 2.6.0...`으로 시작하므로 `$W/after.titles`에서 정확한 문자열을 복사한다.
+- [ ] **Step 4:** 이미 고아가 된 giscus discussion 두 개를 함께 고친다. 제목의 `...` 때문에 현재 `<title>`과 맞지 않는다. #60(`잘 밤에 쓸데없는 생각하기.../Git flow, GitHub flow, GitLab flow`, 댓글 3개)과 #66(`잘 밤에 쓸데없는 생각하기.../[번역] Tig Manual`, 댓글 1개)의 이름을 현재 `<title>` 문자열로 바꾼다. #66 본문의 URL은 2016년 글(`/2016/02/10/tig-manual/`)이므로 제목은 `Tig Manual 2.6.0`이 아니라 `잘 밤에 쓸데없는 생각하기/Tig Manual`이다. (2026-11-30 완료: #72 삭제, #60·#66 이름 변경)
 - [ ] **Step 5:** Step 1~4를 마친 뒤 운영 사이트(아직 이전 테마)의 위 6개 글에서 giscus 위젯에 댓글이 나오는지 확인한다. 그다음 Phase A를 push하고, 배포 후 다시 확인한다.
 - [ ] **Step 6: utterances-bot 제거**: 사용자가 GitHub에서 직접 한다. `https://github.com/settings/installations`에서 utterances 앱을 찾아 Configure를 연다. 이 저장소만 쓰고 있으면 Uninstall을, 다른 저장소도 쓰고 있으면 Repository access에서 `ujuc/ujuc.github.io`만 뺀다. 앱을 제거해도 이미 변환한 discussion은 그대로 남는다.
 - [ ] **Step 7:** `gh api graphql`로 author가 `utterances-bot`이고 열려 있는 issue가 0개인지 확인한다. 그다음 #70에 처리 내역(변환한 discussion 번호, 앱 제거)을 댓글로 남기고 닫는다. 댓글과 닫기는 각각 승인을 받은 뒤 한다.
