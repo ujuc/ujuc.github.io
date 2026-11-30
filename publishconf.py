@@ -19,8 +19,6 @@ DELETE_OUTPUT_DIRECTORY = True
 GOOGLE_ANALYTICS = "G-X9EBSXCBTS"
 GOOGLE_ADSENSE = "ca-pub-1014314833699403"
 
-BMC_CODE = "8967ktT"
-
 # Comment Services
 GISCUS = True
 REPO_NAME = "ujuc/ujuc.github.io"

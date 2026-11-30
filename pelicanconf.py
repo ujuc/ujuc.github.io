@@ -43,9 +43,10 @@ PAGE_PATHS = ["pages"]
 PAGE_URL = "{category}/{slug}/"
 PAGE_SAVE_AS = "{category}/{slug}/index.html"
 
-# Pages template
-DIRECT_TEMPLATES = ["index", "tags", "categories", "archives", "pages"]
-PAGES_SAVE_AS = "pages.html"
+DIRECT_TEMPLATES = ["index", "tags", "categories", "archives"]
+
+# Single-author blog: no author pages
+AUTHOR_SAVE_AS = ""
 
 MENU = (
     ("Blog", "/", "inbox"),
@@ -70,24 +71,16 @@ SOCIAL = (
     ("X", "https://x.com/ujuc", "x-twitter"),
 )
 
-LINKS = ()
-
 DEFAULT_PAGINATION = 5
 STATIC_PATHS = ["img", "misc"]
 EXTRA_PATH_METADATA = {
     "img/favicon.ico": {"path": "favicon.ico"},
     "img/apple-touch-icon.png": {"path": "apple-touch-icon.png"},
 }
-DISPLAY_PAGES_ON_MENU = True
 
 # Uncomment following line if you want document-relative URLs when developing
 RELATIVE_URLS: bool = True
 THEME = "clean/"
-
-AUTHORS = {}
-
-# Code
-PYGMENTS_RST_OPTIONS = {"linenos": "table"}
 
 # markdwon toc
 MARKDOWN = {
