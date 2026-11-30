@@ -34,9 +34,14 @@ supports both Markdown and reStructuredText content.
 
 - `git submodule update --init --recursive` - Initialize and update all submodules
 - `git submodule update --remote` - Update submodules to latest remote version
-- `git submodule foreach git pull origin main` - Pull latest changes for all submodules
 
 **Note**: The `clean` theme is managed as a Git submodule from a separate repository (`git@github.com:ujuc/clean.git`). When cloning this repository, make sure to initialize submodules to get the theme files.
+
+**Theme upgrade order**: commit and push the `clean` submodule first, then bump
+the parent pointer in one commit together with the settings coupled to that
+theme change. Never change the article `<title>` format
+(`{SITENAME}/{title}`) or the giscus `data-mapping`: giscus matches existing
+Discussions by page title, so a change detaches every existing comment thread.
 
 ## Architecture
 
@@ -68,6 +73,7 @@ supports both Markdown and reStructuredText content.
 
 - Korean language support with proper timezone (Asia/Seoul)
 - Mermaid.js integration for diagrams
-- Multiple comment systems (Utterances, Giscus)
+- Giscus comments (`data-mapping="title"`)
+- Year/month/day archive pages
+- `sitemap.xml` via pelican-sitemap (robots.txt `Sitemap:` line via pelican-seo)
 - Google Analytics and AdSense integration in production
-- Buy Me a Coffee integration
