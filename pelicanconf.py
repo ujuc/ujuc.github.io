@@ -103,7 +103,13 @@ MARKDOWN = {
 # Plugins
 PLUGIN_PATHS = []
 
-PLUGINS = ["seo"]
+PLUGINS = ["seo", "sitemap"]
+
+# Sitemap: skip tag listings and pagination pages (hidden pages are skipped by the plugin)
+SITEMAP = {
+    "format": "xml",
+    "exclude": ["^tag/", r"^index\d+\.html$", r"^category/.*\d+\.html$"],
+}
 
 # SEO
 SEO_REPORT = False

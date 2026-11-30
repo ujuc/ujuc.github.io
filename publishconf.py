@@ -5,6 +5,7 @@ from pelicanconf import *
 
 SITEURL = "https://ujuc.github.io"
 RELATIVE_URLS = False
+SEO_ENHANCER_SITEMAP_URL = SITEURL + "/sitemap.xml"
 
 FEED_MAX_ITEMS = 10
 FEED_ALL_RSS = "feeds/rss.xml"
