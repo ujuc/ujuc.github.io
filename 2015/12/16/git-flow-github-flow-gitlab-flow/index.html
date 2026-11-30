@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="git,workflow,github,gitlab" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="git,workflow,github,gitlab" name="keywords"/>
 <meta content="Git flow, GitHub flow, GitLab flow" property="og:title"/>
 <meta content="Git flow, GitHub flow, GitLab flow" name="twitter:title"/>
-<meta content="Git flow, GitHub flow, GitLab flow" itemprop="name"/>
 <meta content="Git flow, GitHub flow, GitLab flow 에대해서 좀 알아보자. 머리아프다." name="description"/>
 <meta content="Git flow, GitHub flow, GitLab flow 에대해서 좀 알아보자. 머리아프다." property="og:description"/>
 <meta content="Git flow, GitHub flow, GitLab flow 에대해서 좀 알아보자. 머리아프다." name="twitter:description"/>
-<meta content="Git flow, GitHub flow, GitLab flow 에대해서 좀 알아보자. 머리아프다." itemprop="description"/>
 <meta content="https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/" property="og:url"/>
 <meta content="2015-12-16T08:50:00+09:00" property="article:published_time"/>
 <meta content="2023-08-26T00:00:00+09:00" property="article:modified_time"/>
@@ -33,9 +33,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -282,14 +288,14 @@ gtag('config', 'G-X9EBSXCBTS');
 </div>
 <p>Github에서 말하는 flow는 너무나도 간단하여 배포, 환경 구성, 릴리즈, 통합에 대한 이슈를 남겨둔 것이 많았다. 그것을 보안하기 위해 GitLab에서 관련 내용들을 추가적으로 덧붙여 설명한 것을 일컫는다.</p>
 <h2 id="production-branch-with-gitlab-flow">Production branch with GitLab flow</h2>
-<p><img alt="GitLab Flow Model - production branch" src="https://about.gitlab.com/images/git_flow/production_branch.png"/></p>
+<p><img alt="GitLab Flow Model - production branch" src="https://web.archive.org/web/20210110162134im_/https://about.gitlab.com/images/git_flow/production_branch.png"/></p>
 <p><code>production</code> 브랜치가 존재하여 커밋한 내용들을 일방적으로 디플로이를 하는 형태. GitHub에서 브랜치 하나를 더 구성하여 사용하는 이것도 조금은 간단한 구성이다.<br/>
 이렇게 구성하면 배포 자동화가 되어있 지않은 구성에서 어떻게 배포를 진행할 것인가에 대한 내용을 담았다. 물론 이걸로 부족하여 다음의 것도 추가되었다.</p>
 <h2 id="environment-branches-with-gitlab-flow">Environment branches with GitLab flow</h2>
-<p><img alt="GitLab Flow Model - environment branch" src="https://about.gitlab.com/images/git_flow/environment_branches.png"/></p>
+<p><img alt="GitLab Flow Model - environment branch" src="https://web.archive.org/web/20170605222649im_/https://about.gitlab.com/images/git_flow/environment_branches.png"/></p>
 <p><code>master</code>와 <code>production</code> 사이에 <code>pre-production</code>을 두어 개발한 내용을 곧장 반영하지 않고 시간을 두고 반영을 하는 것을 말한다. Staging을위한 공간을 만드는 거지…</p>
 <h2 id="release-branches-with-gitlab-flow">Release branches with GitLab flow</h2>
-<p><img alt="GitLab Flow Model - Release branch" src="https://about.gitlab.com/images/git_flow/release_branches.png"/></p>
+<p><img alt="GitLab Flow Model - Release branch" src="https://web.archive.org/web/20210110162135im_/https://about.gitlab.com/images/git_flow/release_branches.png"/></p>
 <p><code>release</code>한 브랜치를 두고서 보안상 문제가 발생한 것이나 백 포트를 위해서 작업을 할 경우, cherry-pick을 이용해서 작업을 진행할 수 도 있다. 아니면 해당 릴리즈에서 발생하는 버그들을 묶어서 수정하는 방식으로 작업한다. 일반적으로 말하는 ‘upstream first’ 정책이다.</p>
 <h2 id="mergepull-requests-with-gitlab-flow">Merge/pull requests with GitLab flow</h2>
 <p>Pull request를 사용하는 방법이다. GitHub Flow에서 하는 방법과 동일하다. 원문은 길게 적어놨는데… 딱히…</p>
@@ -323,10 +329,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -347,21 +350,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

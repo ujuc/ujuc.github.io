@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="git,commit,template" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="git,commit,template" name="keywords"/>
 <meta content="Git commit message template 만들기" property="og:title"/>
 <meta content="Git commit message template 만들기" name="twitter:title"/>
-<meta content="Git commit message template 만들기" itemprop="name"/>
 <meta content="Git commit message 에 변화를 만들고 싶었서 찾아봤다." name="description"/>
 <meta content="Git commit message 에 변화를 만들고 싶었서 찾아봤다." property="og:description"/>
 <meta content="Git commit message 에 변화를 만들고 싶었서 찾아봤다." name="twitter:description"/>
-<meta content="Git commit message 에 변화를 만들고 싶었서 찾아봤다." itemprop="description"/>
 <meta content="https://ujuc.github.io/2020/02/02/git-commit-message-template-man-deul-gi/" property="og:url"/>
 <meta content="2020-02-02T18:41:00+09:00" property="article:published_time"/>
 <meta content="2020-02-02T18:41:00+09:00" property="article:modified_time"/>
@@ -32,9 +32,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -121,69 +127,69 @@ gtag('config', 'G-X9EBSXCBTS');
 <h3 id="2-commit-message-template">2. Commit message Template 작성</h3>
 <p><code>~/.gitmessage</code> 작성을 하자.</p>
 <h4 id="version-26-02-18">version 26-02-18</h4>
-<div class="highlight"><pre><span></span><code><span class="err">#</span><span class="w"> </span><span class="p">&lt;</span><span class="k">type</span><span class="p">&gt;:</span><span class="w"> </span><span class="p">&lt;</span><span class="nx">subject</span><span class="p">&gt;</span>
-<span class="err">#####</span><span class="w"> </span><span class="nx">Subject</span><span class="w"> </span><span class="mi">50</span><span class="w"> </span><span class="nx">characters</span><span class="w"> </span><span class="err">#################</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="o">|</span>
+<div class="highlight"><pre><span></span><code># &lt;type&gt;: &lt;subject&gt;
+##### Subject 50 characters ################# -&gt; |
 
 
-<span class="err">#</span><span class="w"> </span><span class="nx">Body</span><span class="w"> </span><span class="nx">Message</span>
-<span class="err">########</span><span class="w"> </span><span class="nx">Body</span><span class="w"> </span><span class="mi">72</span><span class="w"> </span><span class="nx">characters</span><span class="w"> </span><span class="err">#######################################</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="o">|</span>
+# Body Message
+######## Body 72 characters ####################################### -&gt; |
 
 
-<span class="err">#</span><span class="w"> </span><span class="nx">Issue</span><span class="w"> </span><span class="nx">Tracker</span><span class="w"> </span><span class="nx">Number</span><span class="w"> </span><span class="k">or</span><span class="w"> </span><span class="nx">URL</span>
+# Issue Tracker Number or URL
 
 
-<span class="err">#</span><span class="w"> </span><span class="o">---</span><span class="w"> </span><span class="nx">COMMIT</span><span class="w"> </span><span class="nx">END</span><span class="w"> </span><span class="o">---</span>
-<span class="err">#</span>
-<span class="err">#</span><span class="w"> </span><span class="p">[</span><span class="nx">작성</span><span class="w"> </span><span class="nx">원칙</span><span class="p">]</span><span class="w">  </span><span class="nx">why</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="nx">what</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="nx">how</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="nx">의도</span><span class="err">·</span><span class="nx">맥락</span><span class="err">·</span><span class="nx">협업</span><span class="w"> </span><span class="nx">중심</span>
-<span class="err">#</span>
-<span class="err">#</span><span class="w"> </span><span class="p">[</span><span class="nx">형식</span><span class="p">]</span>
-<span class="err">#</span><span class="w">   </span><span class="p">&lt;</span><span class="k">type</span><span class="p">&gt;:</span><span class="w"> </span><span class="p">&lt;</span><span class="nx">한국어</span><span class="w"> </span><span class="nx">동사형으로</span><span class="w"> </span><span class="nx">끝내다</span><span class="p">&gt;</span><span class="w">  </span><span class="err">←</span><span class="w"> </span><span class="mi">50</span><span class="nx">자</span><span class="w"> </span><span class="nx">이내</span><span class="p">,</span><span class="w"> </span><span class="nx">마침표</span><span class="w"> </span><span class="nx">없음</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">빈</span><span class="w"> </span><span class="nx">줄</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">본문</span><span class="p">:</span><span class="w"> </span><span class="nx">why</span><span class="o">/</span><span class="nx">what</span><span class="w"> </span><span class="nx">중심</span><span class="p">,</span><span class="w"> </span><span class="mi">72</span><span class="nx">자</span><span class="w"> </span><span class="nx">이내</span><span class="p">,</span><span class="w"> </span><span class="s">"-"</span><span class="w"> </span><span class="nx">목록</span><span class="w"> </span><span class="nx">가능</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">빈</span><span class="w"> </span><span class="nx">줄</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">이슈</span><span class="w"> </span><span class="nx">번호</span><span class="w"> </span><span class="nx">또는</span><span class="w"> </span><span class="nx">URL</span>
-<span class="err">#</span>
-<span class="err">#</span><span class="w"> </span><span class="p">[</span><span class="nx">타입</span><span class="p">]</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">feat</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">fix</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">refactor</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">style</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">docs</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">test</span><span class="w"> </span><span class="err">·</span><span class="w"> </span><span class="nx">chore</span>
-<span class="err">#</span>
-<span class="err">#</span><span class="w"> </span><span class="p">[</span><span class="nx">예시</span><span class="p">]</span><span class="w">  </span><span class="nx">docs</span><span class="p">:</span><span class="w"> </span><span class="nx">README</span><span class="p">.</span><span class="nx">md</span><span class="w"> </span><span class="nx">파일을</span><span class="w"> </span><span class="nx">수정하다</span>
+# --- COMMIT END ---
+#
+# [작성 원칙]  why &gt; what &gt; how | 의도·맥락·협업 중심
+#
+# [형식]
+#   &lt;type&gt;: &lt;한국어 동사형으로 끝내다&gt;  ← 50자 이내, 마침표 없음
+#   빈 줄
+#   본문: why/what 중심, 72자 이내, "-" 목록 가능
+#   빈 줄
+#   이슈 번호 또는 URL
+#
+# [타입]
+#   feat · fix · refactor · style · docs · test · chore
+#
+# [예시]  docs: README.md 파일을 수정하다
 </code></pre></div>
 <h4 id="version-19-02-02">version 19-02-02</h4>
-<div class="highlight"><pre><span></span><code><span class="err">#</span><span class="w"> </span><span class="p">&lt;</span><span class="k">type</span><span class="p">&gt;:</span><span class="w"> </span><span class="p">&lt;</span><span class="nx">subject</span><span class="p">&gt;</span>
-<span class="err">#####</span><span class="w"> </span><span class="nx">Subject</span><span class="w"> </span><span class="mi">50</span><span class="w"> </span><span class="nx">characters</span><span class="w"> </span><span class="err">#################</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="o">|</span>
+<div class="highlight"><pre><span></span><code># &lt;type&gt;: &lt;subject&gt;
+##### Subject 50 characters ################# -&gt; |
 
 
-<span class="err">#</span><span class="w"> </span><span class="nx">Body</span><span class="w"> </span><span class="nx">Message</span>
-<span class="err">########</span><span class="w"> </span><span class="nx">Body</span><span class="w"> </span><span class="mi">72</span><span class="w"> </span><span class="nx">characters</span><span class="w"> </span><span class="err">#######################################</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="o">|</span>
+# Body Message
+######## Body 72 characters ####################################### -&gt; |
 
-<span class="err">#</span><span class="w"> </span><span class="nx">Issue</span><span class="w"> </span><span class="nx">Tracker</span><span class="w"> </span><span class="nx">Number</span><span class="w"> </span><span class="k">or</span><span class="w"> </span><span class="nx">URL</span>
+# Issue Tracker Number or URL
 
-<span class="err">#</span><span class="w"> </span><span class="o">---</span><span class="w"> </span><span class="nx">COMMIT</span><span class="w"> </span><span class="nx">END</span><span class="w"> </span><span class="o">---</span>
-<span class="err">#</span><span class="w"> </span><span class="nx">Type</span><span class="w"> </span><span class="nx">can</span><span class="w"> </span><span class="nx">be</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">feat</span><span class="w">    </span><span class="p">:</span><span class="w"> </span><span class="nx">new</span><span class="w"> </span><span class="nx">feature</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">fix</span><span class="w">     </span><span class="p">:</span><span class="w"> </span><span class="nx">bug</span><span class="w"> </span><span class="nx">fix</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">refactor</span><span class="p">:</span><span class="w"> </span><span class="nx">refactoring</span><span class="w"> </span><span class="nx">production</span><span class="w"> </span><span class="nx">code</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">style</span><span class="w">   </span><span class="p">:</span><span class="w"> </span><span class="nx">formatting</span><span class="p">,</span><span class="w"> </span><span class="nx">missing</span><span class="w"> </span><span class="nx">semi</span><span class="w"> </span><span class="nx">colons</span><span class="p">,</span><span class="w"> </span><span class="nx">etc</span><span class="p">;</span><span class="w"> </span><span class="nx">no</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">change</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">docs</span><span class="w">    </span><span class="p">:</span><span class="w"> </span><span class="nx">changes</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="nx">documentation</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">test</span><span class="w">    </span><span class="p">:</span><span class="w"> </span><span class="nx">adding</span><span class="w"> </span><span class="k">or</span><span class="w"> </span><span class="nx">refactoring</span><span class="w"> </span><span class="nx">tests</span>
-<span class="err">#</span><span class="w">             </span><span class="nx">no</span><span class="w"> </span><span class="nx">productin</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">change</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">chore</span><span class="w">   </span><span class="p">:</span><span class="w"> </span><span class="nx">updating</span><span class="w"> </span><span class="nx">grunt</span><span class="w"> </span><span class="nx">tasks</span><span class="w"> </span><span class="nx">etc</span>
-<span class="err">#</span><span class="w">             </span><span class="nx">no</span><span class="w"> </span><span class="nx">production</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">change</span>
-<span class="err">#</span><span class="w"> </span><span class="o">------------------</span>
-<span class="err">#</span><span class="w"> </span><span class="nx">Remember</span><span class="w"> </span><span class="nx">me</span><span class="w"> </span><span class="o">~</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Capitalize</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">subject</span><span class="w"> </span><span class="nx">line</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">제목줄은</span><span class="w"> </span><span class="nx">대문자로</span><span class="w"> </span><span class="nx">시작한다</span><span class="p">.</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Use</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">imperative</span><span class="w"> </span><span class="nx">mood</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">subject</span><span class="w"> </span><span class="nx">line</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">제목줄은</span><span class="w"> </span><span class="nx">명령어로</span><span class="w"> </span><span class="nx">작성한다</span><span class="p">.</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Do</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="nx">end</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">subject</span><span class="w"> </span><span class="nx">line</span><span class="w"> </span><span class="nx">with</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="nx">period</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">제목줄은</span><span class="w"> </span><span class="nx">마침표로</span><span class="w"> </span><span class="nx">끝내지</span><span class="w"> </span><span class="nx">않는다</span><span class="p">.</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Separate</span><span class="w"> </span><span class="nx">subject</span><span class="w"> </span><span class="nx">from</span><span class="w"> </span><span class="nx">body</span><span class="w"> </span><span class="nx">with</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="nx">blank</span><span class="w"> </span><span class="nx">line</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">본문과</span><span class="w"> </span><span class="nx">제목에는</span><span class="w"> </span><span class="nx">빈줄을</span><span class="w"> </span><span class="nx">넣어서</span><span class="w"> </span><span class="nx">구분한다</span><span class="p">.</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Use</span><span class="w"> </span><span class="nx">the</span><span class="w"> </span><span class="nx">body</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="nx">explain</span><span class="w"> </span><span class="nx">what</span><span class="w"> </span><span class="k">and</span><span class="w"> </span><span class="nx">why</span><span class="w"> </span><span class="nx">vs</span><span class="p">.</span><span class="w"> </span><span class="nx">how</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">본문에는</span><span class="w"> </span><span class="s">"어떻게"</span><span class="w"> </span><span class="nx">보다는</span><span class="w"> </span><span class="s">"왜"</span><span class="nx">와</span><span class="w"> </span><span class="s">"무엇을"</span><span class="w"> </span><span class="nx">설명한다</span><span class="p">.</span>
-<span class="err">#</span><span class="w">   </span><span class="nx">Can</span><span class="w"> </span><span class="nx">use</span><span class="w"> </span><span class="nx">multiple</span><span class="w"> </span><span class="nx">lines</span><span class="w"> </span><span class="nx">with</span><span class="w"> </span><span class="s">"-"</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nx">bullet</span><span class="w"> </span><span class="nx">points</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="nx">body</span>
-<span class="err">#</span><span class="w">     </span><span class="nx">본문에</span><span class="w"> </span><span class="nx">목록을</span><span class="w"> </span><span class="nx">나타낼때는</span><span class="w"> </span><span class="s">"-"</span><span class="nx">로</span><span class="w"> </span><span class="nx">시작한다</span><span class="p">.</span>
-<span class="err">#</span><span class="w"> </span><span class="o">------------------</span>
+# --- COMMIT END ---
+# Type can be
+#   feat    : new feature
+#   fix     : bug fix
+#   refactor: refactoring production code
+#   style   : formatting, missing semi colons, etc; no code change
+#   docs    : changes to documentation
+#   test    : adding or refactoring tests
+#             no productin code change
+#   chore   : updating grunt tasks etc
+#             no production code change
+# ------------------
+# Remember me ~
+#   Capitalize the subject line
+#     제목줄은 대문자로 시작한다.
+#   Use the imperative mood in the subject line
+#     제목줄은 명령어로 작성한다.
+#   Do not end the subject line with a period
+#     제목줄은 마침표로 끝내지 않는다.
+#   Separate subject from body with a blank line
+#     본문과 제목에는 빈줄을 넣어서 구분한다.
+#   Use the body to explain what and why vs. how
+#     본문에는 "어떻게" 보다는 "왜"와 "무엇을" 설명한다.
+#   Can use multiple lines with "-" for bullet points in body
+#     본문에 목록을 나타낼때는 "-"로 시작한다.
+# ------------------
 </code></pre></div>
 <ul>
 <li>제목은 50자 이하로…</li>
@@ -207,10 +213,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -231,21 +234,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

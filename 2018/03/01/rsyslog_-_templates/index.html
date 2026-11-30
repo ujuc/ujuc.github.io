@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="syslog,rsyslog,log,system,linux" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="syslog,rsyslog,log,system,linux" name="keywords"/>
 <meta content="RSYSLOG - Templates" property="og:title"/>
 <meta content="RSYSLOG - Templates" name="twitter:title"/>
-<meta content="RSYSLOG - Templates" itemprop="name"/>
 <meta content="Rsyslog 에서 사용되는 template 에 관련된 내용을 정리합시다." name="description"/>
 <meta content="Rsyslog 에서 사용되는 template 에 관련된 내용을 정리합시다." property="og:description"/>
 <meta content="Rsyslog 에서 사용되는 template 에 관련된 내용을 정리합시다." name="twitter:description"/>
-<meta content="Rsyslog 에서 사용되는 template 에 관련된 내용을 정리합시다." itemprop="description"/>
 <meta content="https://ujuc.github.io/2018/03/01/rsyslog_-_templates/" property="og:url"/>
 <meta content="2018-03-01T18:45:41+09:00" property="article:published_time"/>
 <meta content="syslog" property="article:tag"/>
@@ -33,9 +33,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -170,9 +176,9 @@ gtag('config', 'G-X9EBSXCBTS');
 </ul>
 </li>
 </ul>
-<div class="highlight"><pre><span></span><code><span class="nx">set</span><span class="w"> </span><span class="err">$</span><span class="p">!</span><span class="nx">usr</span><span class="p">!</span><span class="nx">tpl2</span><span class="p">!</span><span class="nx">msg</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="err">$</span><span class="nx">msg</span><span class="p">;</span>
-<span class="nx">set</span><span class="w"> </span><span class="err">$</span><span class="p">!</span><span class="nx">usr</span><span class="p">!</span><span class="nx">tpl2</span><span class="p">!</span><span class="nx">dataflow</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="nx">field</span><span class="p">(</span><span class="err">$</span><span class="nx">msg</span><span class="p">,</span><span class="w"> </span><span class="mi">58</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
-<span class="nx">template</span><span class="p">(</span><span class="nx">name</span><span class="p">=</span><span class="s">"tpl2"</span><span class="w"> </span><span class="k">type</span><span class="p">=</span><span class="s">"subtree"</span><span class="w"> </span><span class="nx">subtree</span><span class="p">=</span><span class="s">"$!usr!tpl2"</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code>set $!usr!tpl2!msg = $msg;
+set $!usr!tpl2!dataflow = field($msg, 58, 2);
+template(name="tpl2" type="subtree" subtree="$!usr!tpl2")
 </code></pre></div>
 <ul>
 <li><a href="http://www.rsyslog.com/doc/v8-stable/configuration/templates.html#string"><code>string</code></a><ul>
@@ -205,15 +211,15 @@ gtag('config', 'G-X9EBSXCBTS');
 <span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <p>이렇게 작성하면,</p>
-<div class="highlight"><pre><span></span><code><span class="err">{</span>
-<span class="w">  </span><span class="ss">"@timestamp"</span><span class="err">:</span><span class="w"> </span><span class="ss">"2018-03-01T01:00:00+00:00"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"host"</span><span class="err">:</span><span class="w"> </span><span class="ss">"172.20.245.8"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"severity"</span><span class="err">:</span><span class="w"> </span><span class="ss">"DEBUG"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"facility"</span><span class="err">:</span><span class="w"> </span><span class="ss">"local4"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"syslog-tag"</span><span class="err">:</span><span class="w"> </span><span class="ss">"tag"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"source"</span><span class="err">:</span><span class="w"> </span><span class="ss">"tag"</span><span class="p">,</span>
-<span class="w">  </span><span class="ss">"message"</span><span class="err">:</span><span class="w"> </span><span class="ss">" msgnum:00000000:"</span>
-<span class="err">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"@timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2018-03-01T01:00:00+00:00"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"host"</span><span class="p">:</span><span class="w"> </span><span class="s2">"172.20.245.8"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"severity"</span><span class="p">:</span><span class="w"> </span><span class="s2">"DEBUG"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"facility"</span><span class="p">:</span><span class="w"> </span><span class="s2">"local4"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"syslog-tag"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tag"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tag"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">" msgnum:00000000:"</span>
+<span class="p">}</span>
 </code></pre></div>
 <h3 id="legacy-format">Legacy Format</h3>
 <p>6 이전 버전에서 사용하던 포멧이다. rsyslog template으로 해서 검색을 하면 가장 많이 나오는 포멧. 공식 문서에서는 사용하지 않을 것을 권고하고있다.</p>
@@ -256,10 +262,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -280,21 +283,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="git,git-vendor,git-subtree,dependencies" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="git,git-vendor,git-subtree,dependencies" name="keywords"/>
 <meta content="git-vendor" property="og:title"/>
 <meta content="git-vendor" name="twitter:title"/>
-<meta content="git-vendor" itemprop="name"/>
 <meta content="git-vendor. git 확장이며 git-subtree를 이용하여 vendor 소스를 관리할 수 있도록 도와준다." name="description"/>
 <meta content="git-vendor. git 확장이며 git-subtree를 이용하여 vendor 소스를 관리할 수 있도록 도와준다." property="og:description"/>
 <meta content="git-vendor. git 확장이며 git-subtree를 이용하여 vendor 소스를 관리할 수 있도록 도와준다." name="twitter:description"/>
-<meta content="git-vendor. git 확장이며 git-subtree를 이용하여 vendor 소스를 관리할 수 있도록 도와준다." itemprop="description"/>
 <meta content="https://ujuc.github.io/2016/02/20/git-vender/" property="og:url"/>
 <meta content="2016-02-20T21:02:00+09:00" property="article:published_time"/>
 <meta content="git" property="article:tag"/>
@@ -32,9 +32,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -123,53 +129,52 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>설치는 알아서…</p>
 <h3 id="_2">예제</h3>
 <p>Readme에 있는 예제를 가져왔다. 만들어보는 것보다 낫다 판단해서. 아직 <code>git-subtree</code>를 모르겠는데 뭐…</p>
-<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="o">::</span><span class="err">:</span><span class="n">shell</span>
-<span class="w">  </span><span class="err">$</span><span class="w"> </span><span class="err">#</span><span class="w"> </span><span class="n">Chekout</span><span class="w"> </span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="nv">@v0</span><span class="mf">.1.6</span><span class="w"> </span><span class="n">를</span><span class="w"> </span><span class="n">가져온다</span><span class="p">.</span>
-<span class="w">  </span><span class="err">$</span><span class="w"> </span><span class="n">git</span><span class="w"> </span><span class="n">vendor</span><span class="w"> </span><span class="k">add</span><span class="w"> </span><span class="n">forge</span><span class="w"> </span><span class="nl">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="w"> </span><span class="n">v0</span><span class="mf">.1.6</span>
-<span class="w">  </span><span class="o">+</span><span class="w"> </span><span class="n">git</span><span class="w"> </span><span class="n">subtree</span><span class="w"> </span><span class="k">add</span><span class="w"> </span><span class="c1">--prefix vendor/github.com/brettlangdon/forge --message 'Add "forge" from "https://github.com/brettlangdon/ forge@v0.1.6"</span>
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span><span class="c1"># Chekout github.com/brettlangdon/forge@v0.1.6 를 가져온다.</span>
+<span class="gp">$ </span>git<span class="w"> </span>vendor<span class="w"> </span>add<span class="w"> </span>forge<span class="w"> </span>https://github.com/brettlangdon/forge<span class="w"> </span>v0.1.6
+<span class="go">+ git subtree add --prefix vendor/github.com/brettlangdon/forge --message 'Add "forge" from "https://github.com/brettlangdon/ forge@v0.1.6"</span>
 
-<span class="w">  </span><span class="n">git</span><span class="o">-</span><span class="n">vendor</span><span class="o">-</span><span class="nl">name</span><span class="p">:</span><span class="w"> </span><span class="n">forge</span>
-<span class="w">  </span><span class="n">git</span><span class="o">-</span><span class="n">vendor</span><span class="o">-</span><span class="nl">dir</span><span class="p">:</span><span class="w"> </span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span>
-<span class="w">  </span><span class="n">git</span><span class="o">-</span><span class="n">vendor</span><span class="o">-</span><span class="nl">repository</span><span class="p">:</span><span class="w"> </span><span class="nl">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span>
-<span class="w">  </span><span class="n">git</span><span class="o">-</span><span class="n">vendor</span><span class="o">-</span><span class="k">ref</span><span class="err">:</span><span class="w"> </span><span class="n">v0</span><span class="mf">.1.6</span>
-<span class="w">  </span><span class="s1">' https://github.com/brettlangdon/forge v0.1.6 --squash</span>
-<span class="s1">  git fetch https://github.com/brettlangdon/forge v0.1.6</span>
-<span class="s1">  warning: no common commits</span>
-<span class="s1">  remote: Counting objects: 405, done.</span>
-<span class="s1">  remote: Total 405 (delta 0), reused 0 (delta 0), pack-reused 404</span>
-<span class="s1">  Receiving objects: 100% (405/405), 68.31 KiB | 0 bytes/s, done.</span>
-<span class="s1">  Resolving deltas: 100% (227/227), done.</span>
-<span class="s1">  From https://github.com/brettlangdon/forge</span>
-<span class="s1">   * tag               v0.1.6     -&gt; FETCH_HEAD</span>
-<span class="s1">  Added dir '</span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="s1">'</span>
+<span class="go">git-vendor-name: forge</span>
+<span class="go">git-vendor-dir: vendor/github.com/brettlangdon/forge</span>
+<span class="go">git-vendor-repository: https://github.com/brettlangdon/forge</span>
+<span class="go">git-vendor-ref: v0.1.6</span>
+<span class="go">' https://github.com/brettlangdon/forge v0.1.6 --squash</span>
+<span class="go">git fetch https://github.com/brettlangdon/forge v0.1.6</span>
+<span class="go">warning: no common commits</span>
+<span class="go">remote: Counting objects: 405, done.</span>
+<span class="go">remote: Total 405 (delta 0), reused 0 (delta 0), pack-reused 404</span>
+<span class="go">Receiving objects: 100% (405/405), 68.31 KiB | 0 bytes/s, done.</span>
+<span class="go">Resolving deltas: 100% (227/227), done.</span>
+<span class="go">From https://github.com/brettlangdon/forge</span>
+<span class="go"> * tag               v0.1.6     -&gt; FETCH_HEAD</span>
+<span class="go">Added dir 'vendor/github.com/brettlangdon/forge'</span>
 
-<span class="s1">  $ # 목록으로보면..</span>
-<span class="s1">  $ git vendor list</span>
-<span class="s1">  forge@v0.1.6:</span>
-<span class="s1">      name:   forge</span>
-<span class="s1">      dir:    vendor/github.com/brettlangdon/forge</span>
-<span class="s1">      repo:   https://github.com/brettlangdon/forge</span>
-<span class="s1">      ref:    v0.1.6</span>
-<span class="s1">      commit: 3335840c5f0ad9e821006588f1b16a3385d9c318</span>
+<span class="gp">$ </span><span class="c1"># 목록으로보면..</span>
+<span class="gp">$ </span>git<span class="w"> </span>vendor<span class="w"> </span>list
+<span class="go">forge@v0.1.6:</span>
+<span class="go">    name:   forge</span>
+<span class="go">    dir:    vendor/github.com/brettlangdon/forge</span>
+<span class="go">    repo:   https://github.com/brettlangdon/forge</span>
+<span class="go">    ref:    v0.1.6</span>
+<span class="go">    commit: 3335840c5f0ad9e821006588f1b16a3385d9c318</span>
 
-<span class="s1">  $ # 업데이트를 하면</span>
-<span class="s1">  $ git vendor update forge v0.1.7</span>
-<span class="s1">  From https://github.com/brettlangdon/forge</span>
-<span class="s1">    * tag               v0.1.7     -&gt; FETCH_HEAD</span>
-<span class="s1">  Merge made by the '</span><span class="k">recursive</span><span class="err">'</span><span class="w"> </span><span class="n">strategy</span><span class="p">.</span>
-<span class="w">   </span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="o">/</span><span class="n">forge_test</span><span class="p">.</span><span class="k">go</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">++</span>
-<span class="w">   </span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="o">/</span><span class="n">scanner</span><span class="p">.</span><span class="k">go</span><span class="w">    </span><span class="o">|</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">++++</span>
-<span class="w">   </span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span><span class="o">/</span><span class="n">test</span><span class="p">.</span><span class="n">cfg</span><span class="w">      </span><span class="o">|</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">+</span>
-<span class="w">   </span><span class="mi">3</span><span class="w"> </span><span class="n">files</span><span class="w"> </span><span class="n">changed</span><span class="p">,</span><span class="w"> </span><span class="mi">7</span><span class="w"> </span><span class="n">insertions</span><span class="p">(</span><span class="o">+</span><span class="p">)</span>
+<span class="gp">$ </span><span class="c1"># 업데이트를 하면</span>
+<span class="gp">$ </span>git<span class="w"> </span>vendor<span class="w"> </span>update<span class="w"> </span>forge<span class="w"> </span>v0.1.7
+<span class="go">From https://github.com/brettlangdon/forge</span>
+<span class="go">  * tag               v0.1.7     -&gt; FETCH_HEAD</span>
+<span class="go">Merge made by the 'recursive' strategy.</span>
+<span class="go"> vendor/github.com/brettlangdon/forge/forge_test.go | 2 ++</span>
+<span class="go"> vendor/github.com/brettlangdon/forge/scanner.go    | 4 ++++</span>
+<span class="go"> vendor/github.com/brettlangdon/forge/test.cfg      | 1 +</span>
+<span class="go"> 3 files changed, 7 insertions(+)</span>
 
-<span class="w">  </span><span class="err">$</span><span class="w"> </span><span class="err">#</span><span class="w"> </span><span class="n">확인하면</span><span class="p">..</span>
-<span class="w">  </span><span class="err">$</span><span class="w"> </span><span class="n">git</span><span class="w"> </span><span class="n">vendor</span><span class="w"> </span><span class="n">list</span>
-<span class="w">  </span><span class="n">forge</span><span class="nv">@v0</span><span class="mf">.1.7</span><span class="err">:</span>
-<span class="w">      </span><span class="nl">name</span><span class="p">:</span><span class="w">   </span><span class="n">forge</span>
-<span class="w">      </span><span class="nl">dir</span><span class="p">:</span><span class="w">    </span><span class="n">vendor</span><span class="o">/</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span>
-<span class="w">      </span><span class="nl">repo</span><span class="p">:</span><span class="w">   </span><span class="nl">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">brettlangdon</span><span class="o">/</span><span class="n">forge</span>
-<span class="w">      </span><span class="k">ref</span><span class="err">:</span><span class="w">    </span><span class="n">v0</span><span class="mf">.1.7</span>
-<span class="w">      </span><span class="k">commit</span><span class="err">:</span><span class="w"> </span><span class="mi">071</span><span class="n">c5f108e0af39bf67a87fc766ea9bfb72b9ee7</span>
+<span class="gp">$ </span><span class="c1"># 확인하면..</span>
+<span class="gp">$ </span>git<span class="w"> </span>vendor<span class="w"> </span>list
+<span class="go">forge@v0.1.7:</span>
+<span class="go">    name:   forge</span>
+<span class="go">    dir:    vendor/github.com/brettlangdon/forge</span>
+<span class="go">    repo:   https://github.com/brettlangdon/forge</span>
+<span class="go">    ref:    v0.1.7</span>
+<span class="go">    commit: 071c5f108e0af39bf67a87fc766ea9bfb72b9ee7</span>
 </code></pre></div>
 <h2 id="_3">관련 페이지</h2>
 <ul>
@@ -179,10 +184,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -203,21 +205,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

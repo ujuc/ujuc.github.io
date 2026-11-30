@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="env,shell,environment" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="env,shell,environment" name="keywords"/>
 <meta content="direnv" property="og:title"/>
 <meta content="direnv" name="twitter:title"/>
-<meta content="direnv" itemprop="name"/>
 <meta content="이것 참… 결국 env 종류를 다 돌고 있다." name="description"/>
 <meta content="이것 참… 결국 env 종류를 다 돌고 있다." property="og:description"/>
 <meta content="이것 참… 결국 env 종류를 다 돌고 있다." name="twitter:description"/>
-<meta content="이것 참… 결국 env 종류를 다 돌고 있다." itemprop="description"/>
 <meta content="https://ujuc.github.io/2017/02/08/direnv/" property="og:url"/>
 <meta content="2017-02-08T20:44:05+09:00" property="article:published_time"/>
 <meta content="env" property="article:tag"/>
@@ -31,9 +31,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -146,19 +152,19 @@ $<span class="w"> </span>make<span class="w"> </span>install
 <div class="highlight"><pre><span></span><code>eval `direnv hook tcsh`
 </code></pre></div>
 <p>다음으로는 다음과 같이 설정해주면 된다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">$</span><span class="w"> </span><span class="n">cd</span><span class="w"> </span><span class="n">playground</span>
-<span class="o">$</span><span class="w"> </span><span class="n">echo</span><span class="w"> </span><span class="k">export</span><span class="w"> </span><span class="n">FOO</span><span class="o">=</span><span class="n">foo</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="o">.</span><span class="n">envrc</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="n">error</span><span class="w"> </span><span class="o">.</span><span class="n">envrc</span><span class="w"> </span><span class="k">is</span><span class="w"> </span><span class="n">blocked</span><span class="o">.</span><span class="w"> </span><span class="n">Run</span><span class="w"> </span><span class="err">`</span><span class="n">direnv</span><span class="w"> </span><span class="n">allow</span><span class="err">`</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="n">approve</span><span class="w"> </span><span class="n">its</span><span class="w"> </span><span class="n">content</span><span class="o">.</span>
-<span class="o">$</span><span class="w"> </span><span class="n">direnv</span><span class="w"> </span><span class="n">allow</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="n">loading</span><span class="w"> </span><span class="o">.</span><span class="n">envrc</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="k">export</span><span class="w"> </span><span class="o">+</span><span class="n">FOO</span><span class="w"> </span><span class="o">-</span><span class="n">PS2</span>
-<span class="o">$</span><span class="w"> </span><span class="n">cd</span><span class="w"> </span><span class="o">..</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="n">unloading</span>
-<span class="o">$</span><span class="w"> </span><span class="n">cd</span><span class="w"> </span><span class="n">playground</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="n">loading</span><span class="w"> </span><span class="o">.</span><span class="n">envrc</span>
-<span class="n">direnv</span><span class="p">:</span><span class="w"> </span><span class="k">export</span><span class="w"> </span><span class="o">+</span><span class="n">FOO</span><span class="w"> </span><span class="o">-</span><span class="n">PS2</span>
-<span class="o">$</span><span class="w"> </span><span class="n">echo</span><span class="w"> </span><span class="o">$</span><span class="p">{</span><span class="n">FOO</span><span class="p">}</span>
-<span class="n">foo</span>
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>playground
+<span class="gp">$ </span><span class="nb">echo</span><span class="w"> </span><span class="nb">export</span><span class="w"> </span><span class="nv">FOO</span><span class="o">=</span>foo<span class="w"> </span>&gt;<span class="w"> </span>.envrc
+<span class="go">direnv: error .envrc is blocked. Run `direnv allow` to approve its content.</span>
+<span class="gp">$ </span>direnv<span class="w"> </span>allow
+<span class="go">direnv: loading .envrc</span>
+<span class="go">direnv: export +FOO -PS2</span>
+<span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>..
+<span class="go">direnv: unloading</span>
+<span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>playground
+<span class="go">direnv: loading .envrc</span>
+<span class="go">direnv: export +FOO -PS2</span>
+<span class="gp">$ </span><span class="nb">echo</span><span class="w"> </span><span class="si">${</span><span class="nv">FOO</span><span class="si">}</span>
+<span class="go">foo</span>
 </code></pre></div>
 <p>사용법은 간단하다.</p>
 <p>그런데 이걸 쓰는 이유는 코드에 자동으로 생성하는 비번이나 아니면 Auth token 등을 넣으실껀데…<br/>
@@ -169,10 +175,7 @@ $<span class="w"> </span>make<span class="w"> </span>install
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -193,21 +196,17 @@ $<span class="w"> </span>make<span class="w"> </span>install
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

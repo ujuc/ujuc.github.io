@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="php,psr-1,psr,transelate" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="php,psr-1,psr,transelate" name="keywords"/>
 <meta content="PSR-1: Basic Coding Standard" property="og:title"/>
 <meta content="PSR-1: Basic Coding Standard" name="twitter:title"/>
-<meta content="PSR-1: Basic Coding Standard" itemprop="name"/>
 <meta content="PSR-1, 기본 코딩 표준 번역" name="description"/>
 <meta content="PSR-1, 기본 코딩 표준 번역" property="og:description"/>
 <meta content="PSR-1, 기본 코딩 표준 번역" name="twitter:description"/>
-<meta content="PSR-1, 기본 코딩 표준 번역" itemprop="description"/>
 <meta content="https://ujuc.github.io/2018/11/17/psr-1:_basic_coding_standard/" property="og:url"/>
 <meta content="2018-11-17T12:11:55+09:00" property="article:published_time"/>
 <meta content="2019-03-22T16:50:00+09:00" property="article:modified_time"/>
@@ -33,9 +33,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -122,38 +128,45 @@ gtag('config', 'G-X9EBSXCBTS');
 <ul>
 <li>
 <p>[MUST] 파일은 <code>&lt;?php</code> 와 <code>&lt;?=</code> 태그만 사용해야 합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="nx">Files</span><span class="w"> </span><span class="nx">MUST</span><span class="w"> </span><span class="nx">use</span><span class="w"> </span><span class="nx">only</span><span class="w"> </span><span class="sb">`</span><span class="cp">&lt;?php</span><span class="sb">` and `</span><span class="o">&lt;?=</span><span class="err">`</span> <span class="nx">tags</span><span class="o">.</span>
-</code></pre></div>
+<blockquote>
+<p>Files MUST use only <code>&lt;?php</code> and <code>&lt;?=</code> tags.</p>
+</blockquote>
 </li>
 <li>
 <p>[MUST] 파일은 PHP 코드에 BOM 없이 UTF-8만 사용해야 합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="nv">Files</span><span class="w"> </span><span class="nv">MUST</span><span class="w"> </span><span class="nv">use</span><span class="w"> </span><span class="nv">only</span><span class="w"> </span><span class="nv">UTF</span><span class="o">-</span><span class="mi">8</span><span class="w"> </span><span class="nv">without</span><span class="w"> </span><span class="nv">BOM</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nv">PHP</span><span class="w"> </span><span class="nv">code</span>.
-</code></pre></div>
+<blockquote>
+<p>Files MUST use only UTF-8 without BOM for PHP code.</p>
+</blockquote>
 </li>
 <li>
 <p>[SHOULD] 파일에는 심벌 (classes, functions, constants, 등)을 선언<em>하거나</em> 사이드 이펙트 (예, 출력 생성, .ini 설정 변경, 등)을 발생시키는 작업 중 하나만 하여야 합니다. [SHOULD NOT] 둘이 같이 선언되면 안됩니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="n">Files</span><span class="w"> </span><span class="n">SHOULD</span><span class="w"> </span><span class="o">*</span><span class="n">either</span><span class="o">*</span><span class="w"> </span><span class="n">declare</span><span class="w"> </span><span class="n">symbols</span><span class="w"> </span><span class="p">(</span><span class="n">classes</span><span class="p">,</span><span class="w"> </span><span class="n">functions</span><span class="p">,</span><span class="w"> </span><span class="n">constants</span><span class="p">,</span><span class="w"> </span><span class="n">etc</span><span class="o">.</span><span class="p">)</span><span class="w"> </span><span class="o">*</span><span class="ow">or</span><span class="o">*</span><span class="w"> </span><span class="n">cause</span><span class="w"> </span><span class="n">side</span><span class="o">-</span><span class="n">effects</span><span class="w"> </span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">g</span><span class="o">.</span><span class="w"> </span><span class="n">generate</span><span class="w"> </span><span class="n">output</span><span class="p">,</span><span class="w"> </span><span class="n">change</span><span class="w"> </span><span class="o">.</span><span class="n">ini</span><span class="w"> </span><span class="n">settings</span><span class="p">,</span><span class="w"> </span><span class="n">etc</span><span class="o">.</span><span class="p">)</span><span class="w"> </span><span class="n">but</span><span class="w"> </span><span class="n">SHOULD</span><span class="w"> </span><span class="n">NOT</span><span class="w"> </span><span class="n">do</span><span class="w"> </span><span class="n">both</span><span class="o">.</span>
-</code></pre></div>
+<blockquote>
+<p>Files SHOULD <em>either</em> declare symbols (classes, functions, constants, etc.) <em>or</em> cause side-effects (e.g. generate output, change .ini settings, etc.) but SHOULD NOT do both.</p>
+</blockquote>
 </li>
 <li>
 <p>[MUST] Namespaces와 classes는 반드시 “autoloading” 해야 합니다. PSR: [<a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md">~~PSR-0~~</a>, <a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md">PSR-4</a>]</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="n">Namespaces</span><span class="w"> </span><span class="ow">and</span><span class="w"> </span><span class="n">classes</span><span class="w"> </span><span class="n">MUST</span><span class="w"> </span><span class="n">follow</span><span class="w"> </span><span class="n">an</span><span class="w"> </span><span class="err">“</span><span class="n">autoloading</span><span class="err">”</span><span class="w"> </span><span class="n">PSR</span><span class="p">:</span><span class="w"> </span><span class="p">[[</span><span class="n">PSR</span><span class="o">-</span><span class="mi">0</span><span class="p">](</span><span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="n">php</span><span class="o">-</span><span class="n">fig</span><span class="o">/</span><span class="n">fig</span><span class="o">-</span><span class="n">standards</span><span class="o">/</span><span class="n">blob</span><span class="o">/</span><span class="k">master</span><span class="o">/</span><span class="n">accepted</span><span class="o">/</span><span class="n">PSR</span><span class="o">-</span><span class="mf">0.</span><span class="n">md</span><span class="p">),</span><span class="w"> </span><span class="p">[</span><span class="n">PSR</span><span class="o">-</span><span class="mi">4</span><span class="p">](</span><span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="n">php</span><span class="o">-</span><span class="n">fig</span><span class="o">/</span><span class="n">fig</span><span class="o">-</span><span class="n">standards</span><span class="o">/</span><span class="n">blob</span><span class="o">/</span><span class="k">master</span><span class="o">/</span><span class="n">accepted</span><span class="o">/</span><span class="n">PSR</span><span class="o">-</span><span class="mi">4</span><span class="o">-</span><span class="n">autoloader</span><span class="o">.</span><span class="n">md</span><span class="p">)]</span><span class="o">.</span>
-</code></pre></div>
+<blockquote>
+<p>Namespaces and classes MUST follow an “autoloading” PSR: [<a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md">PSR-0</a>, <a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md">PSR-4</a>].</p>
+</blockquote>
 </li>
 <li>
 <p>[MUST] 클레스 이름은 반드시 <code>StudlyCaps</code> 로 선언되어야 합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="k">names</span><span class="w"> </span><span class="n">MUST</span><span class="w"> </span><span class="n">be</span><span class="w"> </span><span class="n">declared</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n n-Quoted">`StudlyCaps`</span><span class="p">.</span>
-</code></pre></div>
+<blockquote>
+<p>Class names MUST be declared in <code>StudlyCaps</code>.</p>
+</blockquote>
 </li>
 <li>
 <p>[MUST] 클래스 상수는 모두 대문자로 밑줄 구분 기호로 선언해야 합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">constants</span><span class="w"> </span><span class="n">MUST</span><span class="w"> </span><span class="n">be</span><span class="w"> </span><span class="n">declared</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">all</span><span class="w"> </span><span class="n">upper</span><span class="w"> </span><span class="n">case</span><span class="w"> </span><span class="n">with</span><span class="w"> </span><span class="n">underscore</span><span class="w"> </span><span class="n">separators</span><span class="o">.</span>
-</code></pre></div>
+<blockquote>
+<p>Class constants MUST be declared in all upper case with underscore separators.</p>
+</blockquote>
 </li>
 <li>
 <p>[MUST] 메소드 이름은 <code>camelCase</code> 로 선언되어야 합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="o">&gt;</span><span class="w"> </span><span class="n">Method</span><span class="w"> </span><span class="k">names</span><span class="w"> </span><span class="n">MUST</span><span class="w"> </span><span class="n">be</span><span class="w"> </span><span class="n">declared</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n n-Quoted">`camelCase`</span><span class="p">.</span>
-</code></pre></div>
+<blockquote>
+<p>Method names MUST be declared in <code>camelCase</code>.</p>
+</blockquote>
 </li>
 </ul>
 <h2 id="2">2. 파일</h2>
@@ -292,10 +305,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -316,21 +326,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>

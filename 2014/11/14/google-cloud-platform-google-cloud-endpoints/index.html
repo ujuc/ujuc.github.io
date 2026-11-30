@@ -4,22 +4,22 @@
 <head>
 <!-- Meta -->
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ujuc" name="author"/>
 <meta content="잘 밤에 쓸데없는 생각하기" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ko-KR" property="inLanguage"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" property="og:image"/>
 <!-- Twitter Card data-->
 <meta content="summary" name="twitter:card"/>
-<meta content="잘 밤에 쓸데없는 생각하기" name="twitter:site"/>
-<meta content="google,cloud,gcp,google cloud platform,google cloud endpoint" name="keyward"/>
+<meta content="@ujuc" name="twitter:site"/>
+<meta content="https://ujuc.github.io/img/logo.jpg" name="twitter:image"/>
+<meta content="article" property="og:type"/>
+<meta content="google,cloud,gcp,google cloud platform,google cloud endpoint" name="keywords"/>
 <meta content="[Google Cloud Platfrom] Google Cloud Endpoints" property="og:title"/>
 <meta content="[Google Cloud Platfrom] Google Cloud Endpoints" name="twitter:title"/>
-<meta content="[Google Cloud Platfrom] Google Cloud Endpoints" itemprop="name"/>
 <meta content="Google Cloud Endpoints 간략하게 확인하기." name="description"/>
 <meta content="Google Cloud Endpoints 간략하게 확인하기." property="og:description"/>
 <meta content="Google Cloud Endpoints 간략하게 확인하기." name="twitter:description"/>
-<meta content="Google Cloud Endpoints 간략하게 확인하기." itemprop="description"/>
 <meta content="https://ujuc.github.io/2014/11/14/google-cloud-platform-google-cloud-endpoints/" property="og:url"/>
 <meta content="2014-11-14T15:05:00+09:00" property="article:published_time"/>
 <meta content="2016-03-01T00:38:00+09:00" property="article:modified_time"/>
@@ -34,9 +34,15 @@
     </title>
 <!-- Style sheet -->
 <!-- Latest compiled and minified CSS -->
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" rel="stylesheet"/>
-<script crossorigin="anonymous" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/44208652df.js"></script>
+<!-- Icon -->
+<link href="https://ujuc.github.io/favicon.ico" rel="icon"/>
+<link href="https://ujuc.github.io/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&amp;family=Nanum+Gothic+Coding:wght@400;700&amp;family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
 <!-- Style -->
 <link href="https://ujuc.github.io/theme/css/style.css" rel="stylesheet" type="text/css"/>
 <link href="https://ujuc.github.io/theme/css/pygments.css" rel="stylesheet" type="text/css"/>
@@ -144,40 +150,38 @@ gtag('config', 'G-X9EBSXCBTS');
 <li><code>/_ah/spi/.*</code> URL은 <code>app.yaml</code> 파일에 하나만 가능함.</li>
 <li>
 <p>여러 API를 사용하고 싶으면 <code>main.py</code> 에 일반 예제들처럼 API클래스를 생성하고 다음과 같이 설정해주면됨.</p>
-<div class="highlight"><pre><span></span><code>    :::python
-    # app.yaml
-    <span class="k">-</span> url: /_ah/spi/.*
-      script: main.application
+<div class="highlight"><pre><span></span><code><span class="c1"># app.yaml</span>
+<span class="o">-</span> <span class="n">url</span><span class="p">:</span> <span class="o">/</span><span class="n">_ah</span><span class="o">/</span><span class="n">spi</span><span class="o">/.*</span>
+  <span class="n">script</span><span class="p">:</span> <span class="n">main</span><span class="o">.</span><span class="n">application</span>
 
-    # main.py
-    application = endpoints.api_server([App1_api, App2_api, ...])
+<span class="c1"># main.py</span>
+<span class="n">application</span> <span class="o">=</span> <span class="n">endpoints</span><span class="o">.</span><span class="n">api_server</span><span class="p">([</span><span class="n">App1_api</span><span class="p">,</span> <span class="n">App2_api</span><span class="p">,</span> <span class="o">...</span><span class="p">])</span>
 </code></pre></div>
 </li>
 <li>
 <p>하나의 API에 여러 클래스를 두고 싶다면 아래의 방법으로 구성</p>
-<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="o">::</span><span class="err">:</span><span class="n">python</span>
-<span class="w">    </span><span class="err">#</span><span class="w"> </span><span class="n">API를</span><span class="w"> </span><span class="n">종류별로</span><span class="w"> </span><span class="n">나눔</span>
-<span class="w">    </span><span class="n">test_api_v1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">endpoints</span><span class="p">.</span><span class="n">api</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'test'</span><span class="p">,</span><span class="w"> </span><span class="n">version</span><span class="o">=</span><span class="s1">'v1.0'</span><span class="p">)</span>
-<span class="w">    </span><span class="n">test1_api_v1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">endpoints</span><span class="p">.</span><span class="n">api</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'test1'</span><span class="p">,</span><span class="w"> </span><span class="n">version</span><span class="o">=</span><span class="s1">'v1.0'</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># API를 종류별로 나눔</span>
+<span class="n">test_api_v1</span> <span class="o">=</span> <span class="n">endpoints</span><span class="o">.</span><span class="n">api</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'test'</span><span class="p">,</span> <span class="n">version</span><span class="o">=</span><span class="s1">'v1.0'</span><span class="p">)</span>
+<span class="n">test1_api_v1</span> <span class="o">=</span> <span class="n">endpoints</span><span class="o">.</span><span class="n">api</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'test1'</span><span class="p">,</span> <span class="n">version</span><span class="o">=</span><span class="s1">'v1.0'</span><span class="p">)</span>
 
-<span class="w">    </span><span class="err">#</span><span class="w"> </span><span class="n">API를</span><span class="w"> </span><span class="n">처리할</span><span class="w"> </span><span class="n">Class구성</span>
-<span class="w">    </span><span class="nv">@test_api_v1</span><span class="p">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'hello'</span><span class="p">)</span>
-<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="n">Hello</span><span class="p">(</span><span class="n">remote</span><span class="p">.</span><span class="n">Service</span><span class="p">)</span><span class="err">:</span>
-<span class="w">        </span><span class="n">pass</span>
+<span class="c1"># API를 처리할 Class구성</span>
+<span class="nd">@test_api_v1</span><span class="o">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'hello'</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Hello</span><span class="p">(</span><span class="n">remote</span><span class="o">.</span><span class="n">Service</span><span class="p">):</span>
+    <span class="k">pass</span>
 
-<span class="w">    </span><span class="nv">@test_api_v1</span><span class="p">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'bye'</span><span class="p">)</span>
-<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="n">Bye</span><span class="p">(</span><span class="n">remote</span><span class="p">.</span><span class="n">Service</span><span class="p">)</span><span class="err">:</span>
-<span class="w">        </span><span class="n">pass</span>
+<span class="nd">@test_api_v1</span><span class="o">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'bye'</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Bye</span><span class="p">(</span><span class="n">remote</span><span class="o">.</span><span class="n">Service</span><span class="p">):</span>
+    <span class="k">pass</span>
 
-<span class="w">    </span><span class="nv">@test1_api_v1</span><span class="p">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'todo'</span><span class="p">)</span>
-<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="n">Todo</span><span class="p">(</span><span class="n">remote</span><span class="p">.</span><span class="n">Service</span><span class="p">)</span><span class="err">:</span>
-<span class="w">        </span><span class="n">pass</span>
+<span class="nd">@test1_api_v1</span><span class="o">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'todo'</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Todo</span><span class="p">(</span><span class="n">remote</span><span class="o">.</span><span class="n">Service</span><span class="p">):</span>
+    <span class="k">pass</span>
 
-<span class="w">    </span><span class="nv">@test1_api_v1</span><span class="p">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'plan'</span><span class="p">)</span>
-<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="k">Plan</span><span class="p">(</span><span class="n">remote</span><span class="p">.</span><span class="n">Service</span><span class="p">)</span><span class="err">:</span>
-<span class="w">        </span><span class="n">pass</span>
+<span class="nd">@test1_api_v1</span><span class="o">.</span><span class="n">api_class</span><span class="p">(</span><span class="n">resource_name</span><span class="o">=</span><span class="s1">'plan'</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Plan</span><span class="p">(</span><span class="n">remote</span><span class="o">.</span><span class="n">Service</span><span class="p">):</span>
+    <span class="k">pass</span>
 
-<span class="w">    </span><span class="n">application</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">endpoints</span><span class="p">.</span><span class="n">api_server</span><span class="p">(</span><span class="o">[</span><span class="n">Hello, Bye, Todo, Plan</span><span class="o">]</span><span class="p">)</span>
+<span class="n">application</span> <span class="o">=</span> <span class="n">endpoints</span><span class="o">.</span><span class="n">api_server</span><span class="p">([</span><span class="n">Hello</span><span class="p">,</span> <span class="n">Bye</span><span class="p">,</span> <span class="n">Todo</span><span class="p">,</span> <span class="n">Plan</span><span class="p">])</span>
 </code></pre></div>
 </li>
 </ul>
@@ -185,9 +189,8 @@ gtag('config', 'G-X9EBSXCBTS');
 <ul>
 <li><code>project-id.appspot.com/_ah/api/explorer</code> 로 접근하여 확인.</li>
 <li>업로드되어 표시되는 시간이 오래걸리니(최소 5분은 걸리는듯.) 올라갔는지 확인을 하려면 Google Developers Console에서 로그로 확인하면된다.</li>
-<li>올라갔다면 아래와 같이 표시된다.<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="o">::</span><span class="err">:</span><span class="n">shell</span>
-<span class="w">    </span><span class="nl">https</span><span class="p">:</span><span class="o">//</span><span class="mi">1</span><span class="o">-</span><span class="n">dot</span><span class="o">-</span><span class="n">project</span><span class="o">-</span><span class="n">id</span><span class="p">.</span><span class="n">appspot</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">_ah</span><span class="o">/</span><span class="n">api</span><span class="o">/</span><span class="n">test</span><span class="nv">@v1</span><span class="mf">.0</span><span class="w"> </span><span class="n">Saved</span>
-<span class="w">    </span><span class="nl">https</span><span class="p">:</span><span class="o">//</span><span class="mi">1</span><span class="o">-</span><span class="n">dot</span><span class="o">-</span><span class="n">project</span><span class="o">-</span><span class="n">id</span><span class="p">.</span><span class="n">appspot</span><span class="p">.</span><span class="n">com</span><span class="o">/</span><span class="n">_ah</span><span class="o">/</span><span class="n">api</span><span class="o">/</span><span class="n">test1</span><span class="nv">@v1</span><span class="mf">.0</span><span class="w"> </span><span class="n">Saved</span>
+<li>올라갔다면 아래와 같이 표시된다.<div class="highlight"><pre><span></span><code>https://1-dot-project-id.appspot.com/_ah/api/test@v1.0<span class="w"> </span>Saved
+https://1-dot-project-id.appspot.com/_ah/api/test1@v1.0<span class="w"> </span>Saved
 </code></pre></div>
 </li>
 </ul>
@@ -202,10 +205,7 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
-<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
-</script>
-</div><div id="utterances">
-<script async="" crossorigin="anonymous" issue-term="url" repo="ujuc/ujuc.github.io" src="https://utteranc.es/client.js" theme="github-light">
+<script async="" crossorigin="anonymous" data-category="General" data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyMDM5MjEy" data-emit-metadata="0" data-lang="ko" data-loading="lazy" data-mapping="title" data-reactions-enabled="1" data-repo="ujuc/ujuc.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnkzMzA2MTA2NQ==" data-theme="light" src="https://giscus.app/client.js">
 </script>
 </div> <div class="text-center">🎗</div>
 </div>
@@ -226,21 +226,17 @@ gtag('config', 'G-X9EBSXCBTS');
     Anythink, Everythink!
   </div>
 <div>
-<span id="social-github"><a href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
-<span id="social-x"><a href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
+<span id="social-github"><a aria-label="Github" href="https://github.com/ujuc"><em class="fa-brands fa-github"></em></a></span>
+<span id="social-x"><a aria-label="X" href="https://x.com/ujuc"><em class="fa-brands fa-x-twitter"></em></a></span>
 </div>
 </div>
 </div> </div>
 <!-- Footer -->
 <div class="container" id="site-footer">
-<div class="row text-right">
-<div class="container" style="margin-bottom: 10px;">
-<em class="fa-regular fa-closed-captioning"></em> <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="http://getpelican.com" target="_blank">Pelican</a>.
-  </div>
+<div class="text-end" style="margin-bottom: 10px;">
+<em class="fa-brands fa-creative-commons"></em> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">BY-SA</a> 2012-2026 ujuc. Built using <a href="https://getpelican.com/" target="_blank">Pelican</a>.
 </div> </div>
-<!-- Javascript -->
-<!--bootstrap-->
-<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script> <div class="contents" id="js">
+<div class="contents" id="js">
 </div>
 </body>
 </html>
