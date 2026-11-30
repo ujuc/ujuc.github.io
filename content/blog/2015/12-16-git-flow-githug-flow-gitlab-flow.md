@@ -166,20 +166,20 @@ Github에서 말하는 flow는 너무나도 간단하여 배포, 환경 구성, 
 
 ## Production branch with GitLab flow
 
-![GitLab Flow Model - production branch](https://about.gitlab.com/images/git_flow/production_branch.png)
+![GitLab Flow Model - production branch](https://web.archive.org/web/20210110162134im_/https://about.gitlab.com/images/git_flow/production_branch.png)
 
 `production` 브랜치가 존재하여 커밋한 내용들을 일방적으로 디플로이를 하는 형태. GitHub에서 브랜치 하나를 더 구성하여 사용하는 이것도 조금은 간단한 구성이다.
 이렇게 구성하면 배포 자동화가 되어있 지않은 구성에서 어떻게 배포를 진행할 것인가에 대한 내용을 담았다. 물론 이걸로 부족하여 다음의 것도 추가되었다.
 
 ## Environment branches with GitLab flow
 
-![GitLab Flow Model - environment branch](https://about.gitlab.com/images/git_flow/environment_branches.png)
+![GitLab Flow Model - environment branch](https://web.archive.org/web/20170605222649im_/https://about.gitlab.com/images/git_flow/environment_branches.png)
 
 `master`와 `production` 사이에 `pre-production`을 두어 개발한 내용을 곧장 반영하지 않고 시간을 두고 반영을 하는 것을 말한다. Staging을위한 공간을 만드는 거지...
 
 ## Release branches with GitLab flow
 
-![GitLab Flow Model - Release branch](https://about.gitlab.com/images/git_flow/release_branches.png)
+![GitLab Flow Model - Release branch](https://web.archive.org/web/20210110162135im_/https://about.gitlab.com/images/git_flow/release_branches.png)
 
 `release`한 브랜치를 두고서 보안상 문제가 발생한 것이나 백 포트를 위해서 작업을 할 경우, cherry-pick을 이용해서 작업을 진행할 수 도 있다. 아니면 해당 릴리즈에서 발생하는 버그들을 묶어서 수정하는 방식으로 작업한다. 일반적으로 말하는 'upstream first' 정책이다.
 
