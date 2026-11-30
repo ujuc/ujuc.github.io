@@ -31,6 +31,14 @@ ARTICLE_PATHS = ["blog"]
 ARTICLE_URL = "{date:%Y}/{date:%m}/{date:%d}/{slug}/"
 ARTICLE_SAVE_AS = "{date:%Y}/{date:%m}/{date:%d}/{slug}/index.html"
 
+# Period archives (targets of pelican-seo breadcrumb URLs)
+YEAR_ARCHIVE_URL = "{date:%Y}/"
+YEAR_ARCHIVE_SAVE_AS = "{date:%Y}/index.html"
+MONTH_ARCHIVE_URL = "{date:%Y}/{date:%m}/"
+MONTH_ARCHIVE_SAVE_AS = "{date:%Y}/{date:%m}/index.html"
+DAY_ARCHIVE_URL = "{date:%Y}/{date:%m}/{date:%d}/"
+DAY_ARCHIVE_SAVE_AS = "{date:%Y}/{date:%m}/{date:%d}/index.html"
+
 PAGE_PATHS = ["pages"]
 PAGE_URL = "{category}/{slug}/"
 PAGE_SAVE_AS = "{category}/{slug}/index.html"
@@ -55,6 +63,8 @@ PAGE_MENU = (
     ),
 )
 
+TWITTER_USERNAME = "ujuc"
+
 SOCIAL = (
     ("Github", "https://github.com/ujuc", "github"),
     ("X", "https://x.com/ujuc", "x-twitter"),
@@ -64,6 +74,10 @@ LINKS = ()
 
 DEFAULT_PAGINATION = 5
 STATIC_PATHS = ["img", "misc"]
+EXTRA_PATH_METADATA = {
+    "img/favicon.ico": {"path": "favicon.ico"},
+    "img/apple-touch-icon.png": {"path": "apple-touch-icon.png"},
+}
 DISPLAY_PAGES_ON_MENU = True
 
 # Uncomment following line if you want document-relative URLs when developing
