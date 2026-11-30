@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
 
       # https://github.com/astral-sh/setup-uv
       - name: Setup uv
-        uses: astral-sh/setup-uv@v7
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
           ignore-nothing-to-cache: true
@@ -38,7 +38,7 @@ jobs:
           echo "google.com, pub-1014314833699403, DIRECT, f08c47fec0942fa0" >> ./output/ads.txt
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceiris/actions-gh-pages@v4.1.0
         with:
           personal_token: ${{ secrets.PERSONAL_TOKEN }}
           publish_branch: master
