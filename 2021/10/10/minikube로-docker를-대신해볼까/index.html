@@ -120,6 +120,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>그런데 이미지 빌드는 어떻게 하는걸까?? <code>docker-compose</code> 처럼 만들면 이미지가 추가되려나…<br/>
 테스트로 진행한 airflow에 있는 <code>docker-compose</code>는 복잡해서 못하는듯.<br/>
 사람이 생성을 해줘야 하는 부분이라 <code>kompose</code> 패키지를 좀더 보고 한번 정리를 해야할꺼같다.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

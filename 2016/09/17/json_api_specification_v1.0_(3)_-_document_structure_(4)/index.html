@@ -147,6 +147,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <blockquote>
 <p>Fields for a <a href="http://jsonapi.org/format/#document-resource-objects">resource object</a> <strong>MUST</strong> share a common namespace with each other and with <code>type</code> and <code>id</code>. In other words, a resource can not have an attribute and relationship with the same name, nor can it have an attribute or relationship named <code>type</code> or <code>id</code>.</p>
 </blockquote></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

@@ -130,6 +130,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>Recoll will index an MS-Word document stored as an attachment to an e-mail message inside a Thunderbird folder archived in a Zip file (and more…). It will also help you search for it with a friendly and powerful interface, and let you open a copy of a PDF at the right page with two clicks. There is little that will remain hidden on your disk.</p>
 </blockquote>
 <p>지금은 맥을 쓰고 있어서 딱히… 내부 검색이 필요한 것들은 전부 구글에… 음 언제 한번써볼까?</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

@@ -192,6 +192,23 @@ sudo update-alternatives --set vi /usr/bin/vim
 이번에 vim 빌드하면서 어쩔 수 없구나를 느끼게되고…<br/>
 brew 참 편한데 옵션이 많지는 않구나라는… 그리고 저것말고는 딱히 추가할 이유가 없긴해서…<br/>
 linux-brew 에서는 어떻게 될련지 모르겠지만 그것까지는 사용하지 않고 있어서 작성하지 않았다.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

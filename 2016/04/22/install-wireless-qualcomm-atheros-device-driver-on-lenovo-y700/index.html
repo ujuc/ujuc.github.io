@@ -136,6 +136,23 @@ sudo<span class="w"> </span>cp<span class="w"> </span>/lib/firmware/ath10k/QCA93
 <p>이건 위에껄 하고 안되면 추가해주도록 하자.</p>
 <div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span>blacklist<span class="w"> </span>ideapad_laptop<span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/modprobe.d/blacklist.conf
 </code></pre></div></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

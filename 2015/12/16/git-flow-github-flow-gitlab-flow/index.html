@@ -326,6 +326,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <hr/>
 <p>2019-03-24: 죽은 링크 삭제, 맞춤법 검사<br/>
 2023-08-26: 죽은 이미지를 살리지 못함, 전체 스타일 변경, CSS 수정.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

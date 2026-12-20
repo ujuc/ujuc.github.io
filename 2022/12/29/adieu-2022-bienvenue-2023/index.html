@@ -165,6 +165,23 @@ gtag('config', 'G-X9EBSXCBTS');
 매번 동일한 모습으로 살아가겠지만, 어제의 나보다 나아지는 내면을 가지기 위해 치열하게 살아가야 한다.</p>
 <p>무언가 하나를 만들어야 다음 발걸음을 나아갈 수 있는 것이 될듯한 모습이 보여서, 꾸준히 앞으로 나아가면서 방향을 잡는 구조를 만들어 나가야겠다.</p>
 <p>내년은 모으기만 해야 할 듯. 쓰기나 투자는 세 번 생각하고 진행해야 할 듯하다. 적립하는 건 줄여놨으니 괜찮은데… 중간에 지를까 봐 걱정이니… 그냥 펀드에 맞기는 게 낫으려나…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

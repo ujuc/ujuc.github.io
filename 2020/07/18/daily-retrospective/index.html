@@ -134,6 +134,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>그러다 보니.. 질문은 <code>오늘의 기분은?</code>, <code>어제는 뭘 했나?</code>, <code>오늘은 무엇을 배웠나?</code>, <code>오늘은 어떻게 지냈나?</code>로 줄었는데… 뭔가 잘 기억안나는건… 같은건 기분 때문인가…<br/>
 그냥 이렇게라도 적어놓으니 머리속이 복잡지 않아서 편하다.</p>
 <p>활용은 나중에 생각하고 꾸준히 적어봐야지…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

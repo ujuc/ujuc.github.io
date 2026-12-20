@@ -123,6 +123,23 @@ source, wants OpenStack's help to penetrate enterprise</a> 라는 글이 올라�
 목록에는 아무도 없다는게... 좀 그래...</p>
 <p>여는 글은 Odin으로 했으나 맺는 글은... 오픈소스 프로젝트 기부에대한 푸념으로...</p>
 </div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

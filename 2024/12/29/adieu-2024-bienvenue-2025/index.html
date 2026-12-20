@@ -207,6 +207,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>오늘 눈을 떠서 자유롭게 글을 쓰고 내가 좋아하는 것을 살 수 있는 지금 상황에 행복을 느끼며…</p>
 <p>내년에는 좋은 사람과 같이 갈 수 있는 기회가 많았으면 한다. 삼재가 시작되니 잘해보자.</p>
 <p>올해도 고생 많았다.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

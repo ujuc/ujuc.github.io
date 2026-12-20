@@ -133,6 +133,23 @@ gtag('config', 'G-X9EBSXCBTS');
 그만큼 많은 사람이 떠났고 그만큼 사람들을 다시 만날 시간이 줄어들고 있다는 느낌이 들어서이지 않을까?</p>
 <p>ps. 첫소절이 국립중앙박물관에서 찍어온건 평생으로 시작되는데… 인터넷으로 찾아보니 생평으로 되어있다.<br/>
 그냥 찍어온걸로 했는데… 뭔가 생평이 맞기도 하고…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

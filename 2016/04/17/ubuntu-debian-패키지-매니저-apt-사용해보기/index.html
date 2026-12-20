@@ -182,6 +182,23 @@ sudo<span class="w"> </span>apt<span class="w"> </span>clean
 <h2 id="_1">맺음</h2>
 <p>동일한 명령어가 여러가지 존재하고 사용하는 방법에 따라 달라지는 것으로 보여지는데…<br/>
 패키지 메니저가 <code>dpkg</code>, <code>aptitude</code>, <code>apt</code>로 나눠져있으니 편한걸로.. 그리고 설치되어있는걸로 사용하면될 듯.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

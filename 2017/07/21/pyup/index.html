@@ -122,6 +122,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>만약, 특정 패키지들은 업글을 하고 싶지 않다면 <a href="https://pyup.io/docs/filter/">filter</a> 항목을 보고 코멘트를 두면 된단다.</p>
 <p>아무리봐도 복잡한건 없다만… 매번 PR로 인한 인스턴스 값이 있을거니까… 그거낸다 생각하고 유료 사용자가 되는 방법도…</p>
 <p>뭘 달아보지…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

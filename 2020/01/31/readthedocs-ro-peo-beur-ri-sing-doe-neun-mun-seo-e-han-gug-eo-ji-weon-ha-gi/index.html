@@ -134,6 +134,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <div class="highlight"><pre><span></span><code>sphinx-build<span class="w"> </span>-b<span class="w"> </span>html<span class="w"> </span>-D<span class="w"> </span><span class="nv">language</span><span class="o">=</span>ko<span class="w"> </span>.<span class="w"> </span>_build/html/ko
 </code></pre></div>
 <p>로 하면된다고 한다. 아직이 부분을 해보지는 않아서 해보고 업뎃하는걸로…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

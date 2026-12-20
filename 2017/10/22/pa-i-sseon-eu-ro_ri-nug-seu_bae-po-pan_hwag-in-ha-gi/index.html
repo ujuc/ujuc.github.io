@@ -150,6 +150,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <li>여기에 키값으로 되어있는 것들이 메소드 명과 1:1 매칭된다.</li>
 </ul>
 <p>다른 것도 많으니 <a href="http://distro.readthedocs.io/en/latest/">문서</a> 확인하자.</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

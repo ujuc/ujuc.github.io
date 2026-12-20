@@ -163,6 +163,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <h3 id="_15">사진 찍으러 다니기</h3>
 <p>같이 갈 수있었던 곳은 많이 갔던것같은데 내가 많이 돌아본 것은 아니다. 그러니 최대한 걷거나 산을 타거나 차를 타고 가서 사진을 찍으면서 돌아다녀보자. 그러다보면 많이 걷고 많이 생각하고 많이 볼 수 있겠지.<br/>
 한국을 벗어나지 못한다는 것이 아쉽긴 하지만, 지금이라도 돌아다니며 모으기 시작하면 또 나중에 볼 것이 생기겠지…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

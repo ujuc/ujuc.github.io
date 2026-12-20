@@ -125,6 +125,23 @@ Sphinx로 문서를 컴파일 할꺼라는 소리가 있어서... 배워봐야�
 <p>그리고 첫번째때 주의해야할 것들도 있고, 그것때문에 한번 날렸다가 다시 만들었...</p>
 <p>이제 산적해있는 것들이나 빨리 써야겠다.</p>
 </div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

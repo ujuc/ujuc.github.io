@@ -159,6 +159,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>오늘의 삽질은 끝…</p>
 <p>PS. Poetry 를 사용하기 위한 actions가 여러개 있는데. <a href="https://github.com/marketplace/actions/setup-poetry">Gr1N/Seup Poetry</a> 를 사용한 것은 별표 많이 받은 Actions가 너무 느려서 였다.<br/>
 명령어 많이 쓰지도 않는데 빌드하는데 1분이상 자기가 잡아먹고 있는건 아니지않는가…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

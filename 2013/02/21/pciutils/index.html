@@ -126,6 +126,23 @@ gtag('config', 'G-X9EBSXCBTS');
 <p>음.. 또 찾았다. 어디냐면..</p>
 <p>pciutils 최신버전을 다운받아서 풀었더니 <code>update_pciids.sh</code>가 있다.ㅡ.ㅡ<br/>
 그냥 이걸 실행시켜주면 알아서 설치가 될듯한데..</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">

@@ -133,6 +133,23 @@ gtag('config', 'G-X9EBSXCBTS');
 그리고서 프로젝트 만드는 것은</p>
 <p><a href="http://hoyoung2.blogspot.com/2010/07/avr-developement-environment-setting.html">Don’t panic! WinAVR + Eclipse + AVR Plug-in Developement Environment Setting</a></p>
 <p>에서 확인하면 끝…</p></div>
+<script>
+      (() => {
+        const images = document.querySelectorAll(
+          '.article-text img:not(a img, button img, [data-no-zoom], .icon)'
+        );
+        if (!images.length) return;
+
+        const script = document.createElement('script');
+        script.src = 'https://ujuc.github.io/theme/js/medium-zoom-1.1.0.min.js';
+        script.onload = () => mediumZoom(images, {
+          margin: 24,
+          background: 'rgba(0, 0, 0, 0.85)',
+          scrollOffset: 40,
+        });
+        document.head.appendChild(script);
+      })();
+    </script>
 <div class="text-center"><em class="fa-regular fa-hand-spock"></em></div>
 <!-- Comment -->
 <div id="giscus">
