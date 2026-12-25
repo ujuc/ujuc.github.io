@@ -5,8 +5,8 @@ code in this repository.
 
 ## Language
 
-**IMPORTANT: Always respond in Korean (한국어) when working with this codebase,
-as this is a Korean personal blog.**
+Always respond in Korean (한국어) when working with this codebase, as this is a
+Korean personal blog.
 
 ## Project Overview
 
@@ -48,8 +48,8 @@ Discussions by page title, so a change detaches every existing comment thread.
 ### Content Structure
 
 - Blog posts are stored in `content/blog/YYYY/` directories
-- Posts use Pelican metadata format with Title, Date, Category, Tags, Slug,
-  Summary
+- Posts use Pelican metadata format with Title, Date, Modified, Category, Tags,
+  Slug, Summary
 - Images are organized in `content/img/YYYY/` matching post dates
 - Content supports both Markdown (.md) and reStructuredText (.rst)
 
