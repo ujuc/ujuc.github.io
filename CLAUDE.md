@@ -67,12 +67,12 @@ Discussions by page title, so a change detaches every existing comment thread.
 - `publishconf.py`: Production configuration with absolute URLs, analytics, and
   feeds
 - Uses custom "clean" theme located in `clean/` directory
-- Markdown extensions include mermaidjs, toc, codehilite, and more
+- Markdown extensions include md-pele (`md_pele`), toc, codehilite, and more
 
 ### Key Features
 
 - Korean language support with proper timezone (Asia/Seoul)
-- Mermaid.js integration for diagrams
+- Mermaid diagrams drawn in the browser by Pele (md-pele)
 - Giscus comments (`data-mapping="title"`)
 - Year/month/day archive pages
 - `sitemap.xml` via pelican-sitemap (robots.txt `Sitemap:` line via pelican-seo)

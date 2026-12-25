@@ -94,7 +94,7 @@ MARKDOWN = {
         "markdown.extensions.smarty": {},
         "markdown.extensions.toc": {},
         "markdown.extensions.wikilinks": {},
-        "markdown_mermaidjs": {},
+        "md_pele": {},
     },
     "output_format": "html5",
     "tab_length": 2,
