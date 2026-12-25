@@ -28,7 +28,7 @@ Something that looks wrong there, or a factual claim that looks wrong in the pro
 
 ## Voice
 
-The author writes 반말 in fragments, with trailing `...`, emoticons and endings such as `~될 듯.` and `~하는 중.`. That is the style, not a defect. A stage-2 수정안 keeps the author's register and ending and changes the fewest words that fix the defect. Fragments and one-line asides get stage-3 fixes only.
+The author writes 반말 in fragments, with trailing `...`, emoticons and endings such as `~될 듯.` and `~하는 중.`. That is the style, not a defect. A stage-2 수정안 keeps the author's register and ending and changes the fewest words that fix the defect. Fragments and one-line asides get stage-3 fixes only: no proposal rewrites one, and none removes one for any reason, 사족 included, except along with a longer paragraph or section around it. A stage-1 proposal that deletes, moves or merges such a paragraph or section leaves the text it keeps as written.
 
 ## Stages
 

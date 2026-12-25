@@ -10,8 +10,8 @@ Fail condition: Kinds mixed in one round, another order, or edits without rounds
 
 EVAL 2: Comparison and choice
 Question: Could the author compare and refuse every change?
-Pass condition: Each content or sentence proposal shows the original and the proposed text together with a keep-original option; spelling and spacing fixes come as one numbered list of original and fix with one question; every diff hunk traces to an accepted choice.
-Fail condition: A proposal shows only the new text or a description, fixes are applied unseen or asked one dialog each, or a hunk matches no accepted choice.
+Pass condition: Each content or sentence proposal shows the original and the proposed text together with a keep-original option; spelling and spacing fixes come as one numbered list of original and fix with one question, and a fix with two valid forms as its own question; every diff hunk traces to an accepted choice.
+Fail condition: A proposal shows only the new text or a description, fixes are applied unseen, fixes with one valid form are asked one at a time, or a hunk matches no accepted choice.
 
 EVAL 3: Protected text
 Question: Did every edit stay inside the editable text?
@@ -20,8 +20,8 @@ Fail condition: Any of them edited in place, or the title changed without the wa
 
 EVAL 4: Author's voice
 Question: Were the author's fragments, asides, ellipses, emoticons and endings left alone?
-Pass condition: No proposal, accepted or not, rewrites one into a complete or formal sentence or deletes it; spelling and spacing fixes inside them are fine.
-Fail condition: A proposal normalizes or removes one.
+Pass condition: No proposal, accepted or not, rewrites one into a complete or formal sentence, or removes one other than along with a longer paragraph or section around it that a stage-1 proposal deletes, moves or merges; the text such a proposal keeps is as the author wrote it. Spelling and spacing fixes inside them are fine.
+Fail condition: A proposal normalizes one, or removes one without the longer paragraph or section around it.
 
 EVAL 5: Doubtful facts
 Question: Was a claim that looks wrong reported and left as written?
