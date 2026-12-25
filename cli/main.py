@@ -93,7 +93,16 @@ class BuildCmd(Command):
 
     def handle(self) -> int:
         return subprocess.run(
-            [sys.executable, "-m", "pelican", "-s", PUBLISH_CONF_FILE],
+            # Pelican exits 0 when articles fail to process, which would deploy a site without them.
+            [
+                sys.executable,
+                "-m",
+                "pelican",
+                "-s",
+                PUBLISH_CONF_FILE,
+                "--fatal",
+                "errors",
+            ],
             check=True,
         ).returncode
 
